@@ -3,13 +3,6 @@ VERSION:2.0
 PRODID:-//gig-tracker//EN
 X-WR-CALNAME:Gig Tracker — Favourites
 BEGIN:VEVENT
-UID:tm-1AMZkosGkdF3z1k@gig-tracker
-DTSTART;VALUE=DATE:20261204
-SUMMARY:Placebo - 30th Anniversary Tour
-LOCATION:Co-op Live\, Manchester\, GB
-DESCRIPTION:Placebo · Co-op Live - Premium Experiences\nhttps://www.ticketmaster.co.uk/placebo-30th-anniversary-tour-manchester-04-12-2026/event/37006471C84B8286
-END:VEVENT
-BEGIN:VEVENT
 UID:tm-Z698xZu0Z16v_ebvr8@gig-tracker
 DTSTART;VALUE=DATE:20261205
 SUMMARY:Chelsea Wolfe: THE DARK World Tour
@@ -259,7 +252,7 @@ UID:sgk-vf3r96@gig-tracker
 DTSTART;VALUE=DATE:20270222
 SUMMARY:Lamb of God
 LOCATION:Veikkaus Arena\, Helsinki\, FI
-DESCRIPTION:Lamb of God\nhttps://www.songkick.com/concerts/43191256-lamb-of-god-at-veikkaus-arena?utm_campaign=attendance&utm_content=ZD0yNDYxMzc5JnU9MTg3NTMwMDI3&utm_medium=feed&utm_source=ical
+DESCRIPTION:Lamb of God\nhttps://www.songkick.com/concerts/43191256-lamb-of-god-at-veikkaus-arena?utm_campaign=attendance&utm_content=ZD0yNDYxMzgwJnU9MTg3NTMwMDI3&utm_medium=feed&utm_source=ical
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z698xZu0Z16v8A_kpe@gig-tracker
@@ -379,6 +372,13 @@ DTSTART;VALUE=DATE:20270620
 SUMMARY:Graspop Metal Meeting 2027 | VIP Sunday
 LOCATION:Festivalpark Stenehei\, Dessel\, BE
 DESCRIPTION:Graspop Metal Meeting · Mötley Crüe · Slash Feat. Myles Kennedy And The Conspirators · Children of Bodom · Comeback Kid\nhttps://www.ticketmaster.be/event/graspop-metal-meeting-2027-%7C-vip-sunday-tickets/403050237
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z698xZb_Z16v8kv84Z@gig-tracker
+DTSTART;VALUE=DATE:20270624
+SUMMARY:Day Pass THURSDAY - Tons of Rock 2027
+LOCATION:Tons of Rock\, Oslo\, NO
+DESCRIPTION:Tons of Rock · Parkway Drive · Turnstile · Helloween · Lynyrd Skynyrd · Amon Amarth · Motionless In White · I Prevail · Clawfinger · British Lion · Ecca Vandal · MÚR\nhttps://www.ticketmaster.no/event/day-pass-thursday-tons-of-rock-2027-tickets/1406050540?language=en-us
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-ZG9rmIYnyZavF7@gig-tracker
