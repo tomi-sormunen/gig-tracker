@@ -3,27 +3,6 @@ VERSION:2.0
 PRODID:-//gig-tracker//EN
 X-WR-CALNAME:Gig Tracker — Favourites
 BEGIN:VEVENT
-UID:tm-Z698xZu0Z16v_ebvr8@gig-tracker
-DTSTART;VALUE=DATE:20261205
-SUMMARY:Chelsea Wolfe: THE DARK World Tour
-LOCATION:ARCHA+\, Praha 1\, CZ
-DESCRIPTION:Chelsea Wolfe · A. A. Williams\nhttps://www.ticketmaster.cz/event/chelsea-wolfe-the-dark-world-tour-tickets/1642601790?language=en-us
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-1AdjZ_kGkUfCsYB@gig-tracker
-DTSTART;VALUE=DATE:20261205
-SUMMARY:Placebo - 30th Anniversary Tour
-LOCATION:OVO Arena Wembley\, London\, GB
-DESCRIPTION:Placebo · The Hunger\nhttps://www.ticketmaster.co.uk/placebo-30th-anniversary-tour-london-05-12-2026/event/3700646D943B1C3A
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-1AMZkowGkeOWK-g@gig-tracker
-DTSTART;VALUE=DATE:20261205
-SUMMARY:Placebo - Venue Premium Tickets
-LOCATION:OVO Arena Wembley\, London\, GB
-DESCRIPTION:Placebo · OVO Arena Wembley - Premium Packages\nhttps://www.ticketmaster.co.uk/placebo-venue-premium-tickets-london-05-12-2026/event/37006472A0F53875
-END:VEVENT
-BEGIN:VEVENT
 UID:tm-1AUZkosGkdo8pje@gig-tracker
 DTSTART;VALUE=DATE:20261207
 SUMMARY:Placebo - 30th Anniversary Tour
@@ -252,7 +231,7 @@ UID:sgk-vf3r96@gig-tracker
 DTSTART;VALUE=DATE:20270222
 SUMMARY:Lamb of God
 LOCATION:Veikkaus Arena\, Helsinki\, FI
-DESCRIPTION:Lamb of God\nhttps://www.songkick.com/concerts/43191256-lamb-of-god-at-veikkaus-arena?utm_campaign=attendance&utm_content=ZD0yNDYxMzgwJnU9MTg3NTMwMDI3&utm_medium=feed&utm_source=ical
+DESCRIPTION:Lamb of God\nhttps://www.songkick.com/concerts/43191256-lamb-of-god-at-veikkaus-arena?utm_campaign=attendance&utm_content=ZD0yNDYxMzgxJnU9MTg3NTMwMDI3&utm_medium=feed&utm_source=ical
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z698xZu0Z16v8A_kpe@gig-tracker
@@ -325,6 +304,13 @@ LOCATION:Temple Newsam\, Leeds\, GB
 DESCRIPTION:Bowling for Soup · Simple Plan · Reel Big Fish · Less Than Jake · The Interrupters · GRADE 2 · Killswitch Engage · Beartooth · Wage War · The Amity Affliction · Erra · Melrose Avenue · From Ashes To New · Sleeping With Sirens · The Used · The Maine · We the Kings · The Academy Is · Cute Is What We Aim for · The Front Bottoms · Four Year Strong · Trophy Eyes · Knuckle Puck · Overgrown · Love Rarely · Hot Milk · Mouth Culture · RedHook · As December Falls · Slam Dunk Festival\nhttps://www.universe.com/events/slam-dunk-festival-2027-north-tickets-HNQ8D3?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
+UID:sk-42664965@gig-tracker
+DTSTART;VALUE=DATE:20270530
+SUMMARY:Slam Dunk Festival - South
+LOCATION:Hatfield Park\, Hatfield\, GB
+DESCRIPTION:Simple Plan · Killswitch Engage · Sleeping with Sirens · Billy Talent · Beartooth · Wage War · The Amity Affliction · We The Kings · The Interrupters · Superheaven · The Used · Loathe · Bowling for Soup · The Front Bottoms · Hot Milk · Cobra Starship · The Maine · As December Falls · ERRA · Reel Big Fish · Less Than Jake · Joyce Manor · The Pretty Wild · Knuckle Puck · The Academy Is... · Melrose Avenue · Four Year Strong · Future Palace · Trophy Eyes · Ben Quad · Love Rarely · Black Gold · Mouth Culture · Grade 2 · Novelists\nhttps://www.skiddle.com/festivals/slam-dunk-festival-south/
+END:VEVENT
+BEGIN:VEVENT
 UID:tm-LvZ18Qnnqzf7n-17sVfBe@gig-tracker
 DTSTART;VALUE=DATE:20270530
 SUMMARY:Slam Dunk Festival 2027 - South
@@ -337,6 +323,13 @@ DTSTART;VALUE=DATE:20270609
 SUMMARY:Download 2027 - 5/3 Night Mini Moshers
 LOCATION:Donington Park\, Derby\, GB
 DESCRIPTION:Download · blink-182 · Bring Me The Horizon · Evanescence · The Prodigy · Mötley Crüe · Faith No More · Pierce The Veil · Turnstile · Parkway Drive · PRESIDENT · 5 Seconds of Summer · I Prevail · The Hives · Bilmuri · PVRIS · BODY COUNT feat. ICE-T · Primus · Kreator · SOFT PLAY · Carpenter Brut · Converge · Carcass · Basement · Better Lovers · Cancer Bats · Castle Rat · Clutch · Currents · Dayseeker · Deaf Havana · Fit for a King · Ghostemane · grandson · Guilt Trip · GWAR · Hanabie. · HEALTH · Highly Suspect · High Vis · Holding Absence · Honey Revenge · Hot Mulligan · JINJER · Malevolence · Murderdolls · Napalm Death · Orbit Culture · SKYND · Soil · Down · Speed · Static Dress · Static-X · The Devil Wears Prada · Waterparks · Ally Nicholas · Ando San · ASAVA · Big Ass Truck I.E. · Bodysnatcher · Cage Fight · Cenobia · Comastatic · Comeback Kid · DeathbyRomy · Dexter and The Moonrocks · Dogma · Dragged Under · Hawthorne Heights · Heaven's Basement · Hollow Pact · Karen Dió · Ladrones · LOCKED SHUT · Nails · Nasty · Never Easy · Pain Of Truth · Paledusk · Point North · Riff Wood · sace6 · Senses Fail · Showing Teeth · Split Chain · Split dogs · Terror · The Howling · The Raven Age · Trash Talk · Villanelle · Violent Vira · Windwaker · Winona Fighter · XCOMM · Breakkaway · EMNW · Maple's Pet Dinosaur · Reclus.É · THE DARK.FM\nhttps://www.ticketmaster.co.uk/download-2027-53-night-mini-moshers-derby-09-06-2027/event/360064BCE40EB65E
+END:VEVENT
+BEGIN:VEVENT
+UID:sk-42504138@gig-tracker
+DTSTART;VALUE=DATE:20270609
+SUMMARY:Download Festival
+LOCATION:Raceway Fields And Forest Donington Park\, Leicestershire \, GB
+DESCRIPTION:5 Seconds of Summer · Evanescence · blink-182 · The Prodigy · Faith No More · Pierce The Veil · I Prevail · Bring Me the Horizon · Ghostemane · Parkway Drive · Turnstile · Static-X · Clutch · The Devil Wears Prada · Dayseeker · Primus · Kreator · Fit For A King · Hot Mulligan · Orbit Culture · Jinjer · Highly Suspect · Violent Vira · Hawthorne Heights · Carpenter Brut · Basement · The Hives · Holding Absence · GWAR · Down · Converge · Malevolence · PVRIS · PRESIDENT · Napalm Death · SPEED · Bilmuri · Waterparks · Carcass · Health · SOiL · Guilt Trip · Point North · Body Count · Static Dress · DeathbyRomy · Terror · Soft Play · Comeback Kid · Castle Rat\nhttps://www.skiddle.com/festivals/download-festival/
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-17uOv0G65wx9J-9@gig-tracker
@@ -395,6 +388,13 @@ LOCATION:Wembley Stadium\, London\, GB
 DESCRIPTION:Slipknot · Marilyn Manson · Lorna Shore · Hatebreed\nhttps://www.ticketmaster.co.uk/slipknot-sicest-stadium-tour-london-03-07-2027/event/23006535DBD80E3B
 END:VEVENT
 BEGIN:VEVENT
+UID:sk-42640846@gig-tracker
+DTSTART;VALUE=DATE:20270805
+SUMMARY:Bloodstock Open Air
+LOCATION:Catton Park\, Walton Upon Trent\, GB
+DESCRIPTION:Motionless in white · Children of Bodom · Electric Callboy · Imminence · Make Them Suffer · Hammerfall · Kanonenfieber · Dethklok · Sylosis · Corrosion of Conformity · Carnifex · The Acacia Strain · Hypocrisy · Mercyful Fate · Madball · GAEREA · Green Lung · Decapitated · Calva Louise · The Halo Effect · Pig Destroyer · Humanity&#39\;s Last Breath · Conan · The Zenith Passage · Witch Club Satan · GAMA BOMB · Dool · Pest Control · De Profundis · Cryptic Shift · False Reality · Tortured Demon · DVNE · Dog Tired · Divine Chaos · Soldiers of Rage · Spitting Glass · BRAT · Pintglass\nhttps://www.skiddle.com/festivals/bloodstock-open-air/
+END:VEVENT
+BEGIN:VEVENT
 UID:tm-Z698xZb_Z1kG6GvPb@gig-tracker
 DTSTART;VALUE=DATE:20270827
 SUMMARY:MESHUGGAH: THE FORTY-YEAR ANOMALY w/ Cult of Luna & Vildhjarta
@@ -435,6 +435,13 @@ DTSTART;VALUE=DATE:20271030
 SUMMARY:Meshuggah - Venue Premium Tickets
 LOCATION:OVO Arena Wembley\, London\, GB
 DESCRIPTION:Meshuggah · OVO Arena Wembley - Premium Packages\nhttps://www.ticketmaster.co.uk/meshuggah-venue-premium-tickets-london-30-10-2027/event/37006561D48A469D
+END:VEVENT
+BEGIN:VEVENT
+UID:sk-42831932@gig-tracker
+DTSTART;VALUE=DATE:20271106
+SUMMARY:Damnation 2027
+LOCATION:BEC Arena\, Manchester\, GB
+DESCRIPTION:Zeal & Ardor · Bell Witch · Cult Leader · Lamp Of Murmuur · Rome (Jerome Reuter)\nhttps://www.skiddle.com/festivals/damnation/
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z698xZu0Z16vCdfAue@gig-tracker
