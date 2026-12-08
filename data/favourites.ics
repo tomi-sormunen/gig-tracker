@@ -3,13 +3,6 @@ VERSION:2.0
 PRODID:-//gig-tracker//EN
 X-WR-CALNAME:Gig Tracker — Favourites
 BEGIN:VEVENT
-UID:tm-1AUZkosGkdo8pje@gig-tracker
-DTSTART;VALUE=DATE:20261207
-SUMMARY:Placebo - 30th Anniversary Tour
-LOCATION:Utilita Arena Cardiff\, Cardiff\, GB
-DESCRIPTION:Placebo\nhttps://www.ticketmaster.co.uk/placebo-30th-anniversary-tour-cardiff-07-12-2026/event/36006471D1416702
-END:VEVENT
-BEGIN:VEVENT
 UID:tm-G5dzZ_okW6vzW@gig-tracker
 DTSTART;VALUE=DATE:20261217
 SUMMARY:Chelsea Wolfe - The DARK World Tour
@@ -227,11 +220,25 @@ LOCATION:Unity Arena\, Fornebu\, NO
 DESCRIPTION:Five Finger Death Punch · Lamb of God · Bleed From Within · Unity Arena\nhttps://www.ticketmaster.no/event/five-finger-death-punch-20th-anniversary-world-tour-tickets/2027321306?language=en-us
 END:VEVENT
 BEGIN:VEVENT
+UID:tm-Z698xZQpZ16vaMFb-E@gig-tracker
+DTSTART;VALUE=DATE:20270221
+SUMMARY:Turmion Kätilöt\, support: Stam1na
+LOCATION:Hydrozagadka\, Warsaw\, PL
+DESCRIPTION:Turmion Katilot · Stam1na\nhttps://www.ticketmaster.pl/event/turmion-katilot-support-stam1na-tickets/1277218867?language=en-us
+END:VEVENT
+BEGIN:VEVENT
 UID:sgk-vf3r96@gig-tracker
 DTSTART;VALUE=DATE:20270222
 SUMMARY:Lamb of God
 LOCATION:Veikkaus Arena\, Helsinki\, FI
-DESCRIPTION:Lamb of God\nhttps://www.songkick.com/concerts/43191256-lamb-of-god-at-veikkaus-arena?utm_campaign=attendance&utm_content=ZD0yNDYxMzgyJnU9MTg3NTMwMDI3&utm_medium=feed&utm_source=ical
+DESCRIPTION:Lamb of God\nhttps://www.songkick.com/concerts/43191256-lamb-of-god-at-veikkaus-arena?utm_campaign=attendance&utm_content=ZD0yNDYxMzgzJnU9MTg3NTMwMDI3&utm_medium=feed&utm_source=ical
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z698xZQpZ16vZJjx8a@gig-tracker
+DTSTART;VALUE=DATE:20270222
+SUMMARY:Turmion Kätilöt\, support: Stam1na
+LOCATION:Klub Zaścianek\, Krakow\, PL
+DESCRIPTION:Turmion Katilot · Stam1na\nhttps://www.ticketmaster.pl/event/turmion-katilot-support-stam1na-tickets/1026722409?language=en-us
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z698xZu0Z16v8A_kpe@gig-tracker
@@ -329,7 +336,7 @@ UID:sk-42504138@gig-tracker
 DTSTART;VALUE=DATE:20270609
 SUMMARY:Download Festival
 LOCATION:Raceway Fields And Forest Donington Park\, Leicestershire \, GB
-DESCRIPTION:5 Seconds of Summer · Evanescence · blink-182 · The Prodigy · Faith No More · Pierce The Veil · I Prevail · Bring Me the Horizon · Ghostemane · Parkway Drive · Turnstile · Static-X · Clutch · The Devil Wears Prada · Dayseeker · Primus · Kreator · Fit For A King · Hot Mulligan · Orbit Culture · Jinjer · Highly Suspect · Violent Vira · Hawthorne Heights · Carpenter Brut · Basement · The Hives · Holding Absence · GWAR · Down · Converge · Malevolence · PVRIS · PRESIDENT · Napalm Death · SPEED · Bilmuri · Waterparks · Carcass · Health · SOiL · Guilt Trip · Point North · Body Count · Static Dress · DeathbyRomy · Terror · Soft Play · Comeback Kid · Castle Rat\nhttps://www.skiddle.com/festivals/download-festival/
+DESCRIPTION:Evanescence · blink-182 · 5 Seconds of Summer · The Prodigy · Faith No More · Pierce The Veil · I Prevail · Bring Me the Horizon · Ghostemane · Parkway Drive · Turnstile · Static-X · Clutch · The Devil Wears Prada · Dayseeker · Primus · Kreator · Fit For A King · Hot Mulligan · Orbit Culture · Jinjer · Highly Suspect · Violent Vira · Hawthorne Heights · Carpenter Brut · Basement · The Hives · Holding Absence · GWAR · Down · Converge · Malevolence · PVRIS · PRESIDENT · Napalm Death · SPEED · Bilmuri · Waterparks · Carcass · Health · Guilt Trip · SOiL · Point North · Body Count · Static Dress · DeathbyRomy · Terror · Soft Play · Comeback Kid · Castle Rat\nhttps://www.skiddle.com/festivals/download-festival/
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-17uOv0G65wx9J-9@gig-tracker
