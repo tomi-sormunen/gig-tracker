@@ -1,564 +1,7 @@
 {
-  "updatedAt": "2026-12-13T19:36:15.102Z",
+  "updatedAt": "2026-12-14T21:48:02.118Z",
   "source": "live",
   "gigs": [
-    {
-      "id": "sk-42793190",
-      "title": "Ambient Leeds: Lines of Silence / Kosmischeboy / OWA / guising",
-      "bands": [
-        "Ambient Leeds: Lines of Silence / Kosmischeboy / OWA / guising"
-      ],
-      "date": "2026-12-13",
-      "time": "19:00",
-      "venue": "Fox And Newt",
-      "city": "Leeds",
-      "country": "GB",
-      "genre": "Electronic",
-      "subGenre": "Post Rock",
-      "url": "https://www.skiddle.com/whats-on/Leeds/Fox-And-Newt/Ambient-Leeds-Lines-of-Silence--Kosmischeboy--OWA--guising/42793190/",
-      "image": "https://d31fr2pwly4c4s.cloudfront.net/4/0/5/2348330_ce5712bc_ambient-leeds-lines-of-silence-kismischeboy-owa-guising.jpg",
-      "isFestival": false,
-      "onSaleDate": null,
-      "availability": null,
-      "priceMin": null,
-      "priceMax": null,
-      "currency": "GBP",
-      "lat": 53.8000425,
-      "lon": -1.5594452,
-      "firstSeen": "2026-12-13T19:36:15.102Z"
-    },
-    {
-      "priceMin": null,
-      "priceMax": null,
-      "currency": null,
-      "lat": 51.488279,
-      "lon": -3.178502,
-      "id": "tm-LvZ18QxX0j-fk_8Z0WezR",
-      "title": "Belle & Sebastian",
-      "bands": [
-        "Belle & Sebastian",
-        "Feel"
-      ],
-      "date": "2026-12-13",
-      "time": "19:00",
-      "venue": "The Great Hall - Cardiff University Students' Union",
-      "city": "Cardiff",
-      "country": "GB",
-      "genre": "Rock",
-      "subGenre": "Alternative Rock",
-      "url": "https://www.universe.com/events/belle-sebastian-tickets-LWYJ65?ref=ticketmaster",
-      "image": "https://s1.ticketm.net/dam/a/3cd/206f6a1a-ffd3-4849-a82f-d03a4d7d03cd_RETINA_PORTRAIT_16_9.jpg",
-      "isFestival": false,
-      "onSaleDate": "2026-06-19T08:00:00Z",
-      "availability": null,
-      "firstSeen": "2026-11-27T14:29:04.712Z"
-    },
-    {
-      "priceMin": null,
-      "priceMax": null,
-      "currency": null,
-      "lat": 53.34194316,
-      "lon": -6.27717376,
-      "id": "tm-1kkZvPu9GA1xw8f",
-      "title": "Block Rockin Beats",
-      "bands": [
-        "Block Rockin Beats"
-      ],
-      "date": "2026-12-13",
-      "time": "20:00",
-      "venue": "Vicar Street",
-      "city": "Dublin",
-      "country": "IE",
-      "genre": "Rock",
-      "subGenre": "Pop",
-      "url": "https://www.ticketmaster.ie/block-rockin-beats-dublin-13-12-2026/event/180065357A8B2414",
-      "image": "https://s1.ticketm.net/dam/a/973/db05ac8d-03cb-4ed5-adf4-85c9284b2973_RETINA_PORTRAIT_16_9.jpg",
-      "isFestival": false,
-      "onSaleDate": "2026-09-25T09:00:00Z",
-      "availability": null,
-      "firstSeen": "2026-09-21T10:16:28.269Z"
-    },
-    {
-      "priceMin": null,
-      "priceMax": null,
-      "currency": null,
-      "lat": null,
-      "lon": null,
-      "id": "tm-LvZ18QiNHDGIIEWg2gJZ2",
-      "title": "BRITISH LION — 6 NIGHTS RESIDENCY at CART & HORSES E15",
-      "bands": [
-        "Steve Harris British Lion",
-        "British Lion"
-      ],
-      "date": "2026-12-13",
-      "time": "19:00",
-      "venue": "Cart & Horses",
-      "city": "London",
-      "country": "GB",
-      "genre": "Rock",
-      "subGenre": "Alternative Rock",
-      "url": "https://www.universe.com/events/british-lion-6-nights-residency-at-cart-horses-e15-tickets-VRN2KY?ref=ticketmaster",
-      "image": "https://s1.ticketm.net/dam/a/a54/2f925fbe-03de-4bd4-bbcc-658fe8ee8a54_356731_RETINA_PORTRAIT_16_9.jpg",
-      "isFestival": false,
-      "onSaleDate": "2026-10-14T17:30:00Z",
-      "availability": null,
-      "firstSeen": "2026-11-27T14:29:04.712Z"
-    },
-    {
-      "id": "sk-43125230",
-      "title": "Call Me Animal / Dead And Drawn / Cargo",
-      "bands": [
-        "Call Me Animal / Dead And Drawn / Cargo"
-      ],
-      "date": "2026-12-13",
-      "time": "18:30",
-      "venue": "The Key Club",
-      "city": "Leeds",
-      "country": "GB",
-      "genre": "Rock",
-      "subGenre": "Grunge",
-      "url": "https://www.skiddle.com/whats-on/Leeds/The-Key-Club/Call-Me-Animal--Dead-And-Drawn--Cargo/43261196/",
-      "image": "https://d31fr2pwly4c4s.cloudfront.net/5/3/0/2457776_933e9eaa_call-me-animal-dead-and-drawn-cargo.jpg",
-      "isFestival": false,
-      "onSaleDate": null,
-      "availability": null,
-      "priceMin": null,
-      "priceMax": null,
-      "currency": "GBP",
-      "lat": 53.8009389,
-      "lon": -1.5437931,
-      "firstSeen": "2026-12-13T19:36:15.102Z"
-    },
-    {
-      "priceMin": null,
-      "priceMax": null,
-      "currency": null,
-      "lat": 53.336575,
-      "lon": -6.265634,
-      "id": "tm-17kZv0G651O4iJq",
-      "title": "Duke Special \" Songs From the Deep Forest \" 20th Anniversary",
-      "bands": [
-        "Duke Special"
-      ],
-      "date": "2026-12-13",
-      "time": "20:00",
-      "venue": "Whelans",
-      "city": "Dublin",
-      "country": "IE",
-      "genre": "Rock",
-      "subGenre": "Alternative Rock",
-      "url": "https://www.ticketmaster.ie/duke-special-songs-from-the-deep-dublin-13-12-2026/event/180064B2A056C99D",
-      "image": "https://s1.ticketm.net/dam/a/ceb/f0a8b271-9b3a-41a2-832f-1ab3909c8ceb_RETINA_PORTRAIT_16_9.jpg",
-      "isFestival": false,
-      "onSaleDate": "2026-05-19T09:00:00Z",
-      "availability": null,
-      "firstSeen": "2026-07-08T21:35:06.551Z"
-    },
-    {
-      "priceMin": null,
-      "priceMax": null,
-      "currency": null,
-      "lat": 55.862637,
-      "lon": -4.265037,
-      "id": "tm-LvZ18QmeukDobKd2rRi0J",
-      "title": "Idlewild",
-      "bands": [
-        "Idlewild"
-      ],
-      "date": "2026-12-13",
-      "time": "19:30",
-      "venue": "King Tuts Wah Wah Hut",
-      "city": "Glasgow",
-      "country": "GB",
-      "genre": "Rock",
-      "subGenre": "Pop",
-      "url": "https://www.universe.com/events/idlewild-tickets-6V752K?ref=ticketmaster",
-      "image": "https://s1.ticketm.net/dam/a/369/db071549-cf6f-447a-80b1-66c43feb2369_20191_RETINA_PORTRAIT_16_9.jpg",
-      "isFestival": false,
-      "onSaleDate": "2026-10-30T10:00:00Z",
-      "availability": null,
-      "firstSeen": "2026-11-27T14:29:04.712Z"
-    },
-    {
-      "id": "sk-42724853",
-      "title": "Oathbreaker + Portrayal of Guilt",
-      "bands": [
-        "Oathbreaker + Portrayal of Guilt"
-      ],
-      "date": "2026-12-13",
-      "time": "19:00",
-      "venue": "Village Underground",
-      "city": "London",
-      "country": "GB",
-      "genre": "Rock",
-      "subGenre": null,
-      "url": "https://www.skiddle.com/whats-on/London/Village-Underground/Oathbreaker--Portrayal-of-Guilt/42724853/",
-      "image": "https://d1plawd8huk6hh.cloudfront.net/assets/default400.png",
-      "isFestival": false,
-      "onSaleDate": null,
-      "availability": null,
-      "priceMin": 28,
-      "priceMax": null,
-      "currency": "GBP",
-      "lat": 51.52357,
-      "lon": -0.07846,
-      "firstSeen": "2026-12-13T19:36:15.102Z"
-    },
-    {
-      "priceMin": null,
-      "priceMax": null,
-      "currency": null,
-      "lat": 53.379243,
-      "lon": -1.472154,
-      "id": "tm-LvZ18Q-E5u12po8ZzSsZB",
-      "title": "Peter Capaldi",
-      "bands": [
-        "Peter Capaldi"
-      ],
-      "date": "2026-12-13",
-      "time": "19:00",
-      "venue": "Network",
-      "city": "Sheffield",
-      "country": "GB",
-      "genre": "Alternative",
-      "subGenre": "Indie Rock",
-      "url": "https://www.universe.com/events/peter-capaldi-tickets-NKP8YD?ref=ticketmaster",
-      "image": "https://images.universe.com/ed4b6a06-4e75-4413-89c3-8d3ca2abe007/-/resize/1200x/-/crop/1200x1200/0,0/-/format/jpeg/-/scale_crop/1024x576/center/-/progressive/yes/-/inline/yes/",
-      "isFestival": false,
-      "onSaleDate": "2026-06-03T09:00:00Z",
-      "availability": null,
-      "firstSeen": "2026-11-27T14:29:04.712Z"
-    },
-    {
-      "id": "sk-42682510",
-      "title": "Pink Flyod Tribute",
-      "bands": [
-        "Pink Flyod Tribute"
-      ],
-      "date": "2026-12-13",
-      "time": "14:00",
-      "venue": "Empire Warrington",
-      "city": "Warrington",
-      "country": "GB",
-      "genre": "Rock",
-      "subGenre": "Metal",
-      "url": "https://www.skiddle.com/whats-on/Warrington/Empire-Warrington/Pink-Flyod-Tribute/42682510/",
-      "image": "https://d31fr2pwly4c4s.cloudfront.net/d/3/2/2328703_03e9bc09_pink-flyod-tribute.jpg",
-      "isFestival": false,
-      "onSaleDate": null,
-      "availability": null,
-      "priceMin": null,
-      "priceMax": null,
-      "currency": "GBP",
-      "lat": 53.3866782,
-      "lon": -2.5923529,
-      "firstSeen": "2026-12-13T19:36:15.102Z"
-    },
-    {
-      "priceMin": null,
-      "priceMax": null,
-      "currency": null,
-      "lat": 51.480543,
-      "lon": -3.181672,
-      "id": "tm-LvZ18QmdZn8ZR4r8TItoW",
-      "title": "Rachel Stamp (acoustic)",
-      "bands": [
-        "Rachel Stamp"
-      ],
-      "date": "2026-12-13",
-      "time": "19:30",
-      "venue": "Fuel Rock Club",
-      "city": "Cardiff",
-      "country": "GB",
-      "genre": "Rock",
-      "subGenre": "Alternative Rock",
-      "url": "https://www.universe.com/events/rachel-stamp-acoustic-tickets-FDJQWP?ref=ticketmaster",
-      "image": "https://images.universe.com/0fab2760-7d70-435b-9944-d314a6c7fd83/-/resize/1200x/-/crop/1200x1200/0,52/-/format/jpeg/-/scale_crop/1024x576/center/-/progressive/yes/-/inline/yes/",
-      "isFestival": false,
-      "onSaleDate": "2026-10-27T15:18:01Z",
-      "availability": null,
-      "firstSeen": "2026-11-27T14:29:04.712Z"
-    },
-    {
-      "id": "sk-43015895",
-      "title": "Scarper  - 81 Renshaw",
-      "bands": [
-        "Scarper  - 81 Renshaw"
-      ],
-      "date": "2026-12-13",
-      "time": "19:00",
-      "venue": "81 Renshaw",
-      "city": "Liverpool",
-      "country": "GB",
-      "genre": "Rock",
-      "subGenre": "Alternative",
-      "url": "https://www.skiddle.com/whats-on/Liverpool/81-Renshaw/Scarper----81-Renshaw/43015895/",
-      "image": "https://d31fr2pwly4c4s.cloudfront.net/6/2/1/2447248_b95b32f8_scarper-81-renshaw.jpg",
-      "isFestival": false,
-      "onSaleDate": null,
-      "availability": null,
-      "priceMin": null,
-      "priceMax": null,
-      "currency": "GBP",
-      "lat": 53.4031415,
-      "lon": -2.9759307,
-      "firstSeen": "2026-12-13T19:36:15.102Z"
-    },
-    {
-      "priceMin": null,
-      "priceMax": null,
-      "currency": null,
-      "lat": 52.95556671,
-      "lon": -1.14421743,
-      "id": "tm-LvZ18QqbNIA1SVZZJwLoa",
-      "title": "Sevendust",
-      "bands": [
-        "Sevendust",
-        "Overgrown"
-      ],
-      "date": "2026-12-13",
-      "time": "18:00",
-      "venue": "The Palais",
-      "city": "Nottingham",
-      "country": "GB",
-      "genre": "Rock",
-      "subGenre": "Alternative Rock",
-      "url": "https://www.universe.com/events/sevendust-tickets-TNXMD1?ref=ticketmaster",
-      "image": "https://s1.ticketm.net/dam/a/b4f/ac0372f1-c214-46ca-8880-694266792b4f_RETINA_PORTRAIT_16_9.jpg",
-      "isFestival": false,
-      "onSaleDate": "2026-04-15T09:00:00Z",
-      "availability": null,
-      "firstSeen": "2026-07-08T21:35:06.551Z"
-    },
-    {
-      "priceMin": null,
-      "priceMax": null,
-      "currency": null,
-      "lat": 53.229791,
-      "lon": -0.537099,
-      "id": "tm-LvZ18QxY6k7TT5OvGPttv",
-      "title": "Skids + Theatre Of Hate",
-      "bands": [
-        "The Skids",
-        "Theatre of Hate"
-      ],
-      "date": "2026-12-13",
-      "time": "19:00",
-      "venue": "The Drill",
-      "city": "Lincoln",
-      "country": "GB",
-      "genre": "Rock",
-      "subGenre": "Pop",
-      "url": "https://www.universe.com/events/skids-theatre-of-hate-tickets-R85LDT?ref=ticketmaster",
-      "image": "https://images.universe.com/533f3768-0b0d-4b03-8e90-19cc0e8845bb/-/format/jpeg/-/scale_crop/1024x576/center/-/progressive/yes/-/inline/yes/",
-      "isFestival": false,
-      "onSaleDate": "2026-06-12T16:00:00Z",
-      "availability": null,
-      "firstSeen": "2026-11-27T14:29:04.712Z"
-    },
-    {
-      "priceMin": null,
-      "priceMax": null,
-      "currency": null,
-      "lat": 52.921971,
-      "lon": -1.480463,
-      "id": "tm-LvZ18QiW_5H8_1fx0tPTv",
-      "title": "Slady",
-      "bands": [
-        "Slady"
-      ],
-      "date": "2026-12-13",
-      "time": "19:00",
-      "venue": "The Hairy Dog",
-      "city": "Derby",
-      "country": "GB",
-      "genre": "Rock",
-      "subGenre": "Blues-Rock",
-      "url": "https://www.universe.com/events/slady-tickets-ZX2CFJ?ref=ticketmaster",
-      "image": "https://images.universe.com/f04e4098-91b3-4cac-8096-a32af6584116/-/format/jpeg/-/scale_crop/1024x576/center/-/progressive/yes/-/inline/yes/",
-      "isFestival": false,
-      "onSaleDate": "2026-10-14T16:00:00Z",
-      "availability": null,
-      "firstSeen": "2026-11-27T14:29:04.712Z"
-    },
-    {
-      "priceMin": null,
-      "priceMax": null,
-      "currency": null,
-      "lat": 51.541642,
-      "lon": -0.10196,
-      "id": "tm-LvZ18QqHzzOJMROvqO0YX",
-      "title": "SLIFT",
-      "bands": [
-        "SLIFT"
-      ],
-      "date": "2026-12-13",
-      "time": "19:00",
-      "venue": "Islington Assembly Hall",
-      "city": "London",
-      "country": "GB",
-      "genre": "Rock",
-      "subGenre": "Alternative Rock",
-      "url": "https://www.universe.com/events/slift-tickets-JRK1PN?ref=ticketmaster",
-      "image": "https://s1.ticketm.net/dam/a/60a/b7a553ec-579e-4ccb-966f-415f5c0a460a_RETINA_PORTRAIT_16_9.jpg",
-      "isFestival": false,
-      "onSaleDate": "2026-04-24T09:00:00Z",
-      "availability": null,
-      "firstSeen": "2026-11-27T14:29:04.712Z"
-    },
-    {
-      "id": "sk-43350606",
-      "title": "Sunday Double Bill - The Session and Tombstone Buzzards",
-      "bands": [
-        "Sunday Double Bill - The Session and Tombstone Buzzards"
-      ],
-      "date": "2026-12-13",
-      "time": "18:00",
-      "venue": "The Church House",
-      "city": "Sheffield",
-      "country": "GB",
-      "genre": "Rock",
-      "subGenre": null,
-      "url": "https://www.skiddle.com/whats-on/Sheffield/The-Church-House/Sunday-Double-Bill---The-Session-and-Tombstone-Buzzards/43350606/",
-      "image": "https://d1plawd8huk6hh.cloudfront.net/assets/default400.png",
-      "isFestival": false,
-      "onSaleDate": null,
-      "availability": null,
-      "priceMin": null,
-      "priceMax": null,
-      "currency": "GBP",
-      "lat": 53.3829561,
-      "lon": -1.4703198,
-      "firstSeen": "2026-12-13T19:36:15.102Z"
-    },
-    {
-      "priceMin": null,
-      "priceMax": null,
-      "currency": null,
-      "lat": 53.809656,
-      "lon": -1.570275,
-      "id": "tm-LvZ18Qn56WhLV5NTHSIa_",
-      "title": "The Wildhearts",
-      "bands": [
-        "The Wildhearts"
-      ],
-      "date": "2026-12-13",
-      "time": "19:00",
-      "venue": "Brudenell Social Club",
-      "city": "Leeds",
-      "country": "GB",
-      "genre": "Rock",
-      "subGenre": "Pop",
-      "url": "https://www.universe.com/events/the-wildhearts-tickets-1RDWY3?ref=ticketmaster",
-      "image": "https://images.universe.com/aa5c1de2-5c40-4aca-a362-27978c3f9f0e/-/resize/1200x/-/crop/1200x1200/0,0/-/format/jpeg/-/scale_crop/1024x576/center/-/progressive/yes/-/inline/yes/",
-      "isFestival": false,
-      "onSaleDate": "2026-09-11T09:00:00Z",
-      "availability": null,
-      "firstSeen": "2026-11-27T14:29:04.712Z"
-    },
-    {
-      "priceMin": null,
-      "priceMax": null,
-      "currency": null,
-      "lat": 53.809656,
-      "lon": -1.570275,
-      "id": "tm-LvZ18QjfpVkQFDZvOcdMy",
-      "title": "These Wicked Rivers",
-      "bands": [
-        "These Wicked Rivers",
-        "Jonny Morgan & The Moral Support"
-      ],
-      "date": "2026-12-13",
-      "time": "19:00",
-      "venue": "Brudenell Social Club",
-      "city": "Leeds",
-      "country": "GB",
-      "genre": "Alternative",
-      "subGenre": "Alternative Rock",
-      "url": "https://www.universe.com/events/these-wicked-rivers-tickets-ZQS57J?ref=ticketmaster",
-      "image": "https://images.universe.com/13a80ec2-8c4b-46ce-8827-28e6d2e24899/-/resize/1200x/-/crop/1200x1200/0,0/-/format/jpeg/-/scale_crop/1024x576/center/-/progressive/yes/-/inline/yes/",
-      "isFestival": false,
-      "onSaleDate": "2026-03-30T09:00:00Z",
-      "availability": null,
-      "firstSeen": "2026-11-27T14:29:04.712Z"
-    },
-    {
-      "id": "sk-42831037",
-      "title": "Waterlines + Lowlife- Birmingham",
-      "bands": [
-        "Waterlines"
-      ],
-      "date": "2026-12-13",
-      "time": "19:00",
-      "venue": "The Flapper Birmingham",
-      "city": "Birmingham",
-      "country": "GB",
-      "genre": "Metal",
-      "subGenre": "Alternative",
-      "url": "https://www.skiddle.com/whats-on/Birmingham/The-Flapper-Birmingham/Waterlines--Lowlife--Birmingham/42831037/",
-      "image": "https://d31fr2pwly4c4s.cloudfront.net/2/0/0/2358177_fe80c5be_waterlines-lowlife-more-tba-birmingham.jpg",
-      "isFestival": false,
-      "onSaleDate": null,
-      "availability": null,
-      "priceMin": null,
-      "priceMax": null,
-      "currency": "GBP",
-      "lat": 52.4804906,
-      "lon": -1.9121944,
-      "firstSeen": "2026-12-13T19:36:15.102Z"
-    },
-    {
-      "priceMin": null,
-      "priceMax": null,
-      "currency": null,
-      "lat": 52.5786863,
-      "lon": -2.1309853,
-      "id": "tm-LvZ18QEsuw1xmJQisY3Ki",
-      "title": "WEDNESDAY 13 / THE BIRTHDAY MASSACRE with opener KILLUS",
-      "bands": [
-        "The Birthday Massacre",
-        "KILLUS",
-        "Wednesday 13"
-      ],
-      "date": "2026-12-13",
-      "time": "18:00",
-      "venue": "KK's Steel Mill",
-      "city": "Wolverhampton",
-      "country": "GB",
-      "genre": "Alternative",
-      "subGenre": "Alternative Rock",
-      "url": "https://www.universe.com/events/wednesday-13-the-birthday-massacre-with-opener-killus-tickets-0X6NHZ?ref=ticketmaster",
-      "image": "https://s1.ticketm.net/dam/a/d72/a4217b0b-3209-444a-8722-001ae2749d72_RETINA_PORTRAIT_16_9.jpg",
-      "isFestival": false,
-      "onSaleDate": "2026-08-21T09:00:00Z",
-      "availability": null,
-      "firstSeen": "2026-08-20T05:20:49.084Z"
-    },
-    {
-      "priceMin": null,
-      "priceMax": null,
-      "currency": null,
-      "lat": 51.546708,
-      "lon": -0.103855,
-      "id": "tm-G5vHZ_5pqjN6S",
-      "title": "Boston Manor",
-      "bands": [
-        "Boston Manor"
-      ],
-      "date": "2026-12-14",
-      "time": "19:30",
-      "venue": "The Garage",
-      "city": "London",
-      "country": "GB",
-      "genre": "Rock",
-      "subGenre": "Punk",
-      "url": "https://www.ticketmaster.co.uk/boston-manor-london-14-12-2026/event/1F0064B59D7231F3",
-      "image": "https://s1.ticketm.net/dam/a/814/f40fed71-0057-427b-affd-a3e70d991814_RETINA_PORTRAIT_16_9.jpg",
-      "isFestival": false,
-      "onSaleDate": "2026-05-29T09:00:00Z",
-      "availability": null,
-      "firstSeen": "2026-11-27T14:29:04.712Z"
-    },
     {
       "priceMin": null,
       "priceMax": null,
@@ -589,206 +32,6 @@
       "priceMin": null,
       "priceMax": null,
       "currency": null,
-      "lat": 55.863711,
-      "lon": -4.298214,
-      "id": "tm-1AUZkGNGkdf5VpH",
-      "title": "Bruce Foxton",
-      "bands": [
-        "Bruce Foxton"
-      ],
-      "date": "2026-12-14",
-      "time": "19:00",
-      "venue": "TV Studio SWG3",
-      "city": "Glasgow",
-      "country": "GB",
-      "genre": "Rock",
-      "subGenre": "Pop",
-      "url": "https://www.ticketmaster.co.uk/bruce-foxton-glasgow-14-12-2026/event/36006323D42F45BC",
-      "image": "https://s1.ticketm.net/dam/c/fbc/b293c0ad-c904-4215-bc59-8d7f2414dfbc_106141_TABLET_LANDSCAPE_LARGE_16_9.jpg",
-      "isFestival": false,
-      "onSaleDate": "2025-09-05T09:00:00Z",
-      "availability": null,
-      "firstSeen": "2026-11-27T14:29:04.712Z"
-    },
-    {
-      "priceMin": null,
-      "priceMax": null,
-      "currency": null,
-      "lat": 55.863711,
-      "lon": -4.298214,
-      "id": "tm-LvZ18QGe1DduOG8ZNEXKa",
-      "title": "Bruce Foxton",
-      "bands": [
-        "Bruce Foxton"
-      ],
-      "date": "2026-12-14",
-      "time": "19:00",
-      "venue": "TV Studio SWG3",
-      "city": "Glasgow",
-      "country": "GB",
-      "genre": "Rock",
-      "subGenre": "Pop",
-      "url": "https://www.universe.com/events/bruce-foxton-tickets-86TMY7?ref=ticketmaster",
-      "image": "https://images.universe.com/b9ed0524-1dc8-47c7-85cb-0c8b1a2a93ad/-/format/jpeg/-/scale_crop/1024x576/center/-/progressive/yes/-/inline/yes/",
-      "isFestival": false,
-      "onSaleDate": "2025-09-09T20:15:40Z",
-      "availability": null,
-      "firstSeen": "2026-11-27T14:29:04.712Z"
-    },
-    {
-      "priceMin": null,
-      "priceMax": null,
-      "currency": null,
-      "lat": 51.532023,
-      "lon": -0.063116,
-      "id": "tm-G5vHZ_3DDd0VE",
-      "title": "Cruel Season",
-      "bands": [
-        "Cruel Season"
-      ],
-      "date": "2026-12-14",
-      "time": "19:00",
-      "venue": "Sebright Arms",
-      "city": "London",
-      "country": "GB",
-      "genre": "Rock",
-      "subGenre": "Pop",
-      "url": "https://www.ticketmaster.co.uk/cruel-season-london-14-12-2026/event/1F00652EFB0E4D27",
-      "image": "https://s1.ticketm.net/dam/c/fbc/b293c0ad-c904-4215-bc59-8d7f2414dfbc_106141_TABLET_LANDSCAPE_LARGE_16_9.jpg",
-      "isFestival": false,
-      "onSaleDate": "2026-09-18T09:00:00Z",
-      "availability": null,
-      "firstSeen": "2026-11-27T14:29:04.712Z"
-    },
-    {
-      "priceMin": null,
-      "priceMax": null,
-      "currency": null,
-      "lat": 54.59511621,
-      "lon": -5.9312439,
-      "id": "tm-17CZv0G6CQ5AOtN",
-      "title": "Florence Road",
-      "bands": [
-        "Florence Road"
-      ],
-      "date": "2026-12-14",
-      "time": "19:00",
-      "venue": "Ulster Hall Belfast",
-      "city": "Belfast",
-      "country": "GB",
-      "genre": "Rock",
-      "subGenre": "Pop",
-      "url": "https://www.ticketmaster.ie/florence-road-belfast-14-12-2026/event/380064E68B160A63",
-      "image": "https://s1.ticketm.net/dam/a/df0/f5e712cb-3a2e-4cab-a3e5-ad8281e69df0_RETINA_PORTRAIT_16_9.jpg",
-      "isFestival": false,
-      "onSaleDate": "2026-07-17T09:00:00Z",
-      "availability": null,
-      "firstSeen": "2026-11-27T14:29:04.712Z"
-    },
-    {
-      "priceMin": null,
-      "priceMax": null,
-      "currency": null,
-      "lat": 53.802291,
-      "lon": -1.547287,
-      "id": "tm-G5dzZ_o5fpSdp",
-      "title": "Jamie T",
-      "bands": [
-        "Jamie T"
-      ],
-      "date": "2026-12-14",
-      "time": "19:00",
-      "venue": "O2 Academy Leeds",
-      "city": "Leeds",
-      "country": "GB",
-      "genre": "Rock",
-      "subGenre": "Pop",
-      "url": "https://www.ticketmaster.co.uk/jamie-t-leeds-14-12-2026/event/3E006512D45B30D6",
-      "image": "https://s1.ticketm.net/dam/a/409/f4d81d54-9917-475e-9305-1275e0483409_RETINA_PORTRAIT_16_9.jpg",
-      "isFestival": false,
-      "onSaleDate": "2026-08-28T09:00:00Z",
-      "availability": null,
-      "firstSeen": "2026-11-27T14:29:04.712Z"
-    },
-    {
-      "priceMin": null,
-      "priceMax": null,
-      "currency": null,
-      "lat": 54.967686,
-      "lon": -1.60195,
-      "id": "tm-1AdjZbzGkTQ8KEs",
-      "title": "Kate Rusby At Christmas",
-      "bands": [
-        "Kate Rusby"
-      ],
-      "date": "2026-12-14",
-      "time": "19:00",
-      "venue": "The Glasshouse International Centre for Music",
-      "city": "Gateshead",
-      "country": "GB",
-      "genre": "Rock",
-      "subGenre": "Pop",
-      "url": "https://www.ticketmaster.co.uk/kate-rusby-at-christmas-gateshead-14-12-2026/event/3700638FDA4139F1",
-      "image": "https://s1.ticketm.net/dam/a/eaa/57ea7361-ae9d-4416-a57b-cd0c57982eaa_RETINA_PORTRAIT_16_9.jpg",
-      "isFestival": false,
-      "onSaleDate": "2025-12-15T16:00:00Z",
-      "availability": null,
-      "firstSeen": "2026-11-27T14:29:04.712Z"
-    },
-    {
-      "priceMin": null,
-      "priceMax": null,
-      "currency": null,
-      "lat": 55.8504496,
-      "lon": -4.2587809,
-      "id": "tm-G5dzZ_6BE-xle",
-      "title": "Kodaline - Farewell Tour",
-      "bands": [
-        "Kodaline"
-      ],
-      "date": "2026-12-14",
-      "time": "19:00",
-      "venue": "O2 Academy Glasgow",
-      "city": "Glasgow",
-      "country": "GB",
-      "genre": "Rock",
-      "subGenre": "Pop",
-      "url": "https://www.ticketmaster.co.uk/kodaline-farewell-tour-glasgow-14-12-2026/event/3E00647EA7862AC2",
-      "image": "https://s1.ticketm.net/dam/a/d28/3965f000-e48b-480e-9ffa-e10c52770d28_RETINA_PORTRAIT_16_9.jpg",
-      "isFestival": false,
-      "onSaleDate": "2026-04-10T09:00:00Z",
-      "availability": null,
-      "firstSeen": "2026-11-27T14:29:04.712Z"
-    },
-    {
-      "id": "sk-43261406",
-      "title": "Music Tonbridge | SOUL & FUNK | NEW ORLEANS | ROCK",
-      "bands": [
-        "Music Tonbridge | SOUL & FUNK | NEW ORLEANS | ROCK"
-      ],
-      "date": "2026-12-14",
-      "time": "18:00",
-      "venue": "The Manor House Tunbridge Wells",
-      "city": "Tunbridge Wells",
-      "country": "GB",
-      "genre": "Rock",
-      "subGenre": "Soul",
-      "url": "https://www.skiddle.com/whats-on/Tunbridge-Wells/The-Manor-House-Tunbridge-Wells/Music-Tonbridge--SOUL--FUNK--NEW-ORLEANS--ROCK/43261406/",
-      "image": "https://d31fr2pwly4c4s.cloudfront.net/c/e/a/2486862_67796522_Music-Tonbridge---SOUL---FUNK---NEW-ORLEANS---ROCK.jpg",
-      "isFestival": false,
-      "onSaleDate": null,
-      "availability": null,
-      "priceMin": null,
-      "priceMax": null,
-      "currency": "GBP",
-      "lat": 51.132323,
-      "lon": 0.262409,
-      "firstSeen": "2026-12-13T19:36:15.102Z"
-    },
-    {
-      "priceMin": null,
-      "priceMax": null,
-      "currency": null,
       "lat": 51.5413286,
       "lon": -0.1457569,
       "id": "tm-LvZ18Q-EGtgX7uOZzTDY0",
@@ -809,162 +52,6 @@
       "onSaleDate": "2026-06-03T09:00:00Z",
       "availability": null,
       "firstSeen": "2026-11-27T14:29:04.712Z"
-    },
-    {
-      "priceMin": null,
-      "priceMax": null,
-      "currency": null,
-      "lat": 53.344318,
-      "lon": -6.266114,
-      "id": "tm-17kZv0G6GJi7fXB",
-      "title": "Razorlight - 'America' 20th Anniversary Tour",
-      "bands": [
-        "Razorlight",
-        "The Molotovs"
-      ],
-      "date": "2026-12-14",
-      "time": "19:00",
-      "venue": "3Olympia Theatre",
-      "city": "Dublin",
-      "country": "IE",
-      "genre": "Rock",
-      "subGenre": "Alternative Rock",
-      "url": "https://www.ticketmaster.ie/razorlight-america-20th-anniversary-tour-dublin-14-12-2026/event/180064C9AC114FBA",
-      "image": "https://s1.ticketm.net/dam/a/3b7/7447d64f-265e-41f1-ac20-4530cca403b7_1871421_RETINA_PORTRAIT_16_9.jpg",
-      "isFestival": false,
-      "onSaleDate": "2026-06-19T08:00:00Z",
-      "availability": null,
-      "firstSeen": "2026-07-08T21:35:06.551Z"
-    },
-    {
-      "priceMin": null,
-      "priceMax": null,
-      "currency": null,
-      "lat": 45.574572,
-      "lon": 9.089663,
-      "id": "tm-ZG9rmIYnyZav1a",
-      "title": "Rock In Coro",
-      "bands": [
-        "Rock in Coro"
-      ],
-      "date": "2026-12-14",
-      "time": "19:00",
-      "venue": "Teatro Greppi",
-      "city": "Bergamo",
-      "country": "IT",
-      "genre": "Rock",
-      "subGenre": "Rock",
-      "url": "https://www.ticketmaster.it/biglietti/rock-in-coro-bergamo-14-12-2026/event/3b1efwyjp6wf",
-      "image": "https://s1.ticketm.net/dam/a/a71/45488ec0-e5dc-4a90-b09b-4e1dec525a71_RETINA_PORTRAIT_16_9.jpg",
-      "isFestival": false,
-      "onSaleDate": "2026-11-20T10:00:00Z",
-      "availability": "soldout",
-      "firstSeen": "2026-11-20T13:41:31.243Z"
-    },
-    {
-      "priceMin": null,
-      "priceMax": null,
-      "currency": null,
-      "lat": 53.464386,
-      "lon": -2.232225,
-      "id": "tm-G5vHZ_FJsDKFg",
-      "title": "Sevendust",
-      "bands": [
-        "Sevendust"
-      ],
-      "date": "2026-12-14",
-      "time": "19:30",
-      "venue": "Manchester Academy 2",
-      "city": "Manchester",
-      "country": "GB",
-      "genre": "Rock",
-      "subGenre": "Alternative Rock",
-      "url": "https://www.ticketmaster.co.uk/sevendust-manchester-14-12-2026/event/1F006489B1ED3235",
-      "image": "https://s1.ticketm.net/dam/a/2bd/34627c91-83e0-46a9-94d1-d5d940b7e2bd_RETINA_PORTRAIT_16_9.jpg",
-      "isFestival": false,
-      "onSaleDate": "2026-04-15T09:00:00Z",
-      "availability": null,
-      "firstSeen": "2026-11-27T14:29:04.712Z"
-    },
-    {
-      "priceMin": null,
-      "priceMax": null,
-      "currency": null,
-      "lat": 52.473277,
-      "lon": -1.900215,
-      "id": "tm-G5dzZ_o1yUvVo",
-      "title": "Sex Pistols feat. Frank Carter- Lap of Honour UK Tour",
-      "bands": [
-        "Frank Carter and Paul Cook, Steve Jones, Glen Matlock of the Sex Pistols",
-        "GIRLBAND!"
-      ],
-      "date": "2026-12-14",
-      "time": "19:00",
-      "venue": "O2 Academy Birmingham",
-      "city": "Birmingham",
-      "country": "GB",
-      "genre": "Rock",
-      "subGenre": "Pop",
-      "url": "https://www.ticketmaster.co.uk/sex-pistols-feat-frank-carter-lap-birmingham-14-12-2026/event/3E006512B9D81D11",
-      "image": "https://s1.ticketm.net/dam/a/1e5/406922aa-a23b-4f1a-b9b1-3069fd9071e5_RETINA_PORTRAIT_16_9.jpg",
-      "isFestival": false,
-      "onSaleDate": "2026-09-04T09:00:00Z",
-      "availability": null,
-      "firstSeen": "2026-11-27T14:29:04.712Z"
-    },
-    {
-      "priceMin": null,
-      "priceMax": null,
-      "currency": null,
-      "lat": 55.864584,
-      "lon": -4.299682,
-      "id": "tm-1AUZk44GkdgHzqL",
-      "title": "Sound Image No. 1: Francis Lung + Caleb Nichols",
-      "bands": [
-        "Francis Lung",
-        "Caleb Nichols"
-      ],
-      "date": "2026-12-14",
-      "time": "19:00",
-      "venue": "The Poetry Club SWG3",
-      "city": "Glasgow",
-      "country": "GB",
-      "genre": "Rock",
-      "subGenre": "Alternative Rock",
-      "url": "https://www.ticketmaster.co.uk/sound-image-no-1-francis-lung-glasgow-14-12-2026/event/36006555F5F3875F",
-      "image": "https://s1.ticketm.net/dam/c/fbc/b293c0ad-c904-4215-bc59-8d7f2414dfbc_106141_TABLET_LANDSCAPE_LARGE_16_9.jpg",
-      "isFestival": false,
-      "onSaleDate": "2026-11-01T10:00:00Z",
-      "availability": null,
-      "firstSeen": "2026-11-27T14:29:04.712Z"
-    },
-    {
-      "priceMin": null,
-      "priceMax": null,
-      "currency": null,
-      "lat": 40.413,
-      "lon": -3.72215,
-      "id": "tm-Z698xZ2qZ1kO8FY8M",
-      "title": "Spotify Equal",
-      "bands": [
-        "Spotify Equal",
-        "Ana Mena",
-        "Belén Aguilera",
-        "SAMURAÏ"
-      ],
-      "date": "2026-12-14",
-      "time": "19:00",
-      "venue": "La Riviera",
-      "city": "Madrid",
-      "country": "ES",
-      "genre": "Rock",
-      "subGenre": "Pop",
-      "url": "https://www.ticketmaster.es/event/spotify-equal-tickets/810230437?language=en-us",
-      "image": "https://s1.ticketm.net/dam/e/374/93750ed0-44aa-4443-9c28-36903184a374_RETINA_PORTRAIT_16_9.jpg",
-      "isFestival": false,
-      "onSaleDate": "2026-11-16T11:00:00Z",
-      "availability": null,
-      "firstSeen": "2026-11-16T13:12:58.129Z"
     },
     {
       "id": "sk-42734091",
@@ -990,31 +77,6 @@
       "lat": 54.897057,
       "lon": -2.936532,
       "firstSeen": "2026-12-13T19:36:15.102Z"
-    },
-    {
-      "priceMin": null,
-      "priceMax": null,
-      "currency": null,
-      "lat": 55.8573357,
-      "lon": -4.2577105,
-      "id": "tm-1AUZkfxGkdxZD-B",
-      "title": "Yourcodenameis: Milo",
-      "bands": [
-        "Yourcodenameis: Milo"
-      ],
-      "date": "2026-12-14",
-      "time": "19:00",
-      "venue": "Audio, Glasgow",
-      "city": "Glasgow",
-      "country": "GB",
-      "genre": "Rock",
-      "subGenre": "Pop",
-      "url": "https://www.ticketmaster.co.uk/yourcodenameis-milo-glasgow-14-12-2026/event/36006522E203B87A",
-      "image": "https://s1.ticketm.net/dam/c/fbc/b293c0ad-c904-4215-bc59-8d7f2414dfbc_106141_TABLET_LANDSCAPE_LARGE_16_9.jpg",
-      "isFestival": false,
-      "onSaleDate": "2026-09-07T09:00:00Z",
-      "availability": null,
-      "firstSeen": "2026-11-27T14:29:04.712Z"
     },
     {
       "priceMin": null,
@@ -1241,7 +303,7 @@
       "genre": "Rock",
       "subGenre": "Pop",
       "url": "https://www.ticketmaster.ie/florence-road-dublin-15-12-2026/event/180064E3DFA67E20",
-      "image": "https://s1.ticketm.net/dam/a/df0/f5e712cb-3a2e-4cab-a3e5-ad8281e69df0_RETINA_PORTRAIT_16_9.jpg",
+      "image": "https://s1.ticketm.net/dam/a/38d/00fcb36f-ca87-4d20-95ee-850a4edda38d_RETINA_PORTRAIT_16_9.jpg",
       "isFestival": false,
       "onSaleDate": "2026-07-17T09:00:00Z",
       "availability": null,
@@ -1932,7 +994,7 @@
       "genre": "Rock",
       "subGenre": "Pop",
       "url": "https://www.ticketmaster.ie/florence-road-dublin-16-12-2026/event/180064E3DFA87E53",
-      "image": "https://s1.ticketm.net/dam/a/df0/f5e712cb-3a2e-4cab-a3e5-ad8281e69df0_RETINA_PORTRAIT_16_9.jpg",
+      "image": "https://s1.ticketm.net/dam/a/38d/00fcb36f-ca87-4d20-95ee-850a4edda38d_RETINA_PORTRAIT_16_9.jpg",
       "isFestival": false,
       "onSaleDate": "2026-07-17T09:00:00Z",
       "availability": null,
@@ -2656,7 +1718,7 @@
       "image": "https://s1.ticketm.net/dam/e/735/07d6215d-369c-4eea-af1b-330764868735_RETINA_PORTRAIT_16_9.jpg",
       "isFestival": false,
       "onSaleDate": "2026-06-21T08:00:00Z",
-      "availability": null,
+      "availability": "soldout",
       "firstSeen": "2026-07-08T21:35:06.551Z"
     },
     {
@@ -3051,7 +2113,7 @@
         "FUMES"
       ],
       "date": "2026-12-17",
-      "time": "19:30",
+      "time": "19:00",
       "venue": "Kaz Stockroom",
       "city": "Liverpool",
       "country": "GB",
@@ -5326,7 +4388,7 @@
       "image": "https://s1.ticketm.net/dam/a/5d7/e0eeb1cf-92ec-415c-a933-e437883bf5d7_RETINA_PORTRAIT_16_9.jpg",
       "isFestival": false,
       "onSaleDate": "2026-05-04T06:00:00Z",
-      "availability": null,
+      "availability": "soldout",
       "firstSeen": "2026-07-08T21:35:06.551Z"
     },
     {
@@ -9284,7 +8346,7 @@
       "lat": 52.25922,
       "lon": 21.03686,
       "id": "tm-Z698xZQpZ1k17xZok",
-      "title": "Panzerfaust",
+      "title": "Panzerfaust, Support: Wstręt",
       "bands": [
         "Panzerfaust"
       ],
@@ -9295,7 +8357,7 @@
       "country": "PL",
       "genre": "Metal",
       "subGenre": "Heavy Metal",
-      "url": "https://www.ticketmaster.pl/event/panzerfaust-tickets/284880446?language=en-us",
+      "url": "https://www.ticketmaster.pl/event/panzerfaust-support-wstret-tickets/284880446?language=en-us",
       "image": "https://s1.ticketm.net/dam/a/f55/f278d87b-bb1f-46fd-a4b8-3845bb7d1f55_RETINA_PORTRAIT_16_9.jpg",
       "isFestival": false,
       "onSaleDate": "2026-07-29T08:00:00Z",
@@ -10557,31 +9619,6 @@
       "firstSeen": "2026-11-30T16:21:10.242Z"
     },
     {
-      "id": "sk-42629766",
-      "title": "The Gerry Cinna-Man Experience",
-      "bands": [
-        "The Gerry Cinna-man Experience"
-      ],
-      "date": "2026-12-23",
-      "time": "19:30",
-      "venue": "Fatbird Live Lounge",
-      "city": "Wigan",
-      "country": "GB",
-      "genre": "Rock",
-      "subGenre": "Indie",
-      "url": "https://www.skiddle.com/whats-on/Wigan/Fatbird-Live-Lounge/The-Gerry-Cinna-Man-Experience/42629766/",
-      "image": "https://d31fr2pwly4c4s.cloudfront.net/a/f/c/2315442_93768387_The-Gerry-Cinna-Man-Experience.jpg",
-      "isFestival": false,
-      "onSaleDate": null,
-      "availability": null,
-      "priceMin": null,
-      "priceMax": null,
-      "currency": "GBP",
-      "lat": 53.5453108,
-      "lon": -2.6321456,
-      "firstSeen": "2026-12-13T19:36:15.102Z"
-    },
-    {
       "priceMin": null,
       "priceMax": null,
       "currency": null,
@@ -11172,7 +10209,8 @@
       "id": "sk-42347148",
       "title": "Tekkin' Back Sunday - Taking Back Sunday Tribute + Emo Party",
       "bands": [
-        "Tekkin' Back Sunday - Taking Back Sunday Tribute + Emo Party"
+        "Failed To Ignite",
+        "Tekkin&#39; Back Sunday"
       ],
       "date": "2026-12-27",
       "time": "19:00",
@@ -12807,7 +11845,7 @@
       "genre": "Alternative",
       "subGenre": "Alternative Rock",
       "url": "https://www.ticketmaster.be/event/morrissey-tickets/794432159",
-      "image": "https://s1.ticketm.net/dam/a/627/c16531c3-947f-4881-947b-7ed25ccf2627_RETINA_PORTRAIT_16_9.jpg",
+      "image": "https://s1.ticketm.net/dam/a/71a/1fc46e60-86eb-4a90-9f09-f7a91584a71a_RETINA_PORTRAIT_16_9.jpg",
       "isFestival": false,
       "onSaleDate": "2026-04-24T08:00:00Z",
       "availability": null,
@@ -12973,7 +12011,7 @@
       "title": "NEW YEARS EVE Feat OVERPASS (DJ Set) and PROPAGANDA DJs",
       "bands": [
         "Overpass",
-        "Propaganda"
+        "Propaganda Club Night"
       ],
       "date": "2026-12-31",
       "time": "21:00",
@@ -14340,7 +13378,8 @@
         "The Gratitudes",
         "Spøgelse",
         "Auditorium",
-        "John Dee"
+        "John Dee",
+        "Rock, punk og metal på Rockefeller, Sentrum Scene og John Dee"
       ],
       "date": "2027-01-08",
       "time": "19:00",
@@ -16088,7 +15127,7 @@
       "lat": 52.5786863,
       "lon": -2.1309853,
       "id": "tm-LvZ18QLwLFUB9YYZ0pLii",
-      "title": "Motocultor Festival Across Europe Tour 2027",
+      "title": "Rhapsody of Fire, Serious Black, Submasq & Aeon God & Rock Out",
       "bands": [
         "Rhapsody of Fire",
         "Serious Black",
@@ -16101,9 +15140,9 @@
       "country": "GB",
       "genre": "Metal",
       "subGenre": "Heavy Metal",
-      "url": "https://www.universe.com/events/motocultor-festival-across-europe-tour-2027-tickets-VP87JY?ref=ticketmaster",
+      "url": "https://www.universe.com/events/rhapsody-of-fire-serious-black-submasq-aeon-god-rock-out-tickets-VP87JY?ref=ticketmaster",
       "image": "https://s1.ticketm.net/dam/a/9ea/f695c011-c381-4aa8-b299-e8307f01a9ea_RETINA_PORTRAIT_16_9.jpg",
-      "isFestival": true,
+      "isFestival": false,
       "onSaleDate": "2026-05-13T08:00:00Z",
       "availability": null,
       "firstSeen": "2026-07-08T21:35:06.551Z"
@@ -16378,9 +15417,9 @@
         "Judy Collins",
         "This is the Kit",
         "The Saw Doctors",
-        "TALISK",
         "Corto.alto",
         "Kate Rusby",
+        "TALISK",
         "YE VAGABONDS",
         "Bess Atwell",
         "Darlingside",
@@ -18306,9 +17345,9 @@
     },
     {
       "id": "sk-42828328",
-      "title": "Glenn's 53rd feat. Imaginary Friends, Deadly Changes & TBC.",
+      "title": "Glenn's 53rd feat. The Chains Length + Imaginary Friends & TBC.",
       "bands": [
-        "Glenn's 53rd feat. Imaginary Friends, Deadly Changes & TBC."
+        "Glenn's 53rd feat. The Chains Length + Imaginary Friends & TBC."
       ],
       "date": "2027-01-16",
       "time": "19:00",
@@ -18317,7 +17356,7 @@
       "country": "GB",
       "genre": "Rock",
       "subGenre": "Metal",
-      "url": "https://www.skiddle.com/whats-on/Sheffield/Arundel-Emporium/Glenns-53rd-feat-Imaginary-Friends-Deadly-Changes--TBC/42828328/",
+      "url": "https://www.skiddle.com/whats-on/Sheffield/Arundel-Emporium/Glenns-53rd-feat-The-Chains-Length--Imaginary-Friends--TBC/42828328/",
       "image": "https://d31fr2pwly4c4s.cloudfront.net/7/5/a/2357306_3202826f_glenn-s-53rd-feat-imaginary-friends-cherry-b-deadly-changes.jpg",
       "isFestival": false,
       "onSaleDate": null,
@@ -21002,6 +20041,31 @@
       "priceMin": null,
       "priceMax": null,
       "currency": null,
+      "lat": 53.807958,
+      "lon": -1.553329,
+      "id": "tm-LvZ18QsRKbF_I04ud0H3Q",
+      "title": "James Marriott",
+      "bands": [
+        "James Marriott"
+      ],
+      "date": "2027-01-21",
+      "time": "19:00",
+      "venue": "Stylus",
+      "city": "Leeds",
+      "country": "GB",
+      "genre": "Alternative",
+      "subGenre": "Indie Rock",
+      "url": "https://www.universe.com/events/james-marriott-tickets-RD3NVZ?ref=ticketmaster",
+      "image": "https://s1.ticketm.net/dam/a/d56/9c44f9f0-a060-494d-94c9-f0de64256d56_RETINA_PORTRAIT_16_9.jpg",
+      "isFestival": false,
+      "onSaleDate": "2026-12-11T10:41:36Z",
+      "availability": null,
+      "firstSeen": "2026-12-14T21:48:02.118Z"
+    },
+    {
+      "priceMin": null,
+      "priceMax": null,
+      "currency": null,
       "lat": 53.41267972,
       "lon": -2.15904579,
       "id": "tm-LvZ18Qn1fwMUxbXyE_EHI",
@@ -21150,6 +20214,31 @@
       "onSaleDate": "2026-10-16T09:00:00Z",
       "availability": null,
       "firstSeen": "2026-10-16T09:22:33.338Z"
+    },
+    {
+      "id": "sk-43362264",
+      "title": "Sunbleach Live at Happy's",
+      "bands": [
+        "Sunbleach Live at Happy's"
+      ],
+      "date": "2027-01-21",
+      "time": "20:00",
+      "venue": "Happy's",
+      "city": "Belfast",
+      "country": "GB",
+      "genre": "Rock",
+      "subGenre": "Alternative",
+      "url": "https://www.skiddle.com/whats-on/Belfast/Happy%27s/Sunbleach-Live-at-Happys/43362264/",
+      "image": "https://d31fr2pwly4c4s.cloudfront.net/1/6/d/2493570_3f40194c_sunbleach-live-at-happy-s.jpg",
+      "isFestival": false,
+      "onSaleDate": null,
+      "availability": null,
+      "priceMin": null,
+      "priceMax": null,
+      "currency": "GBP",
+      "lat": 54.5833491,
+      "lon": -5.9450819,
+      "firstSeen": "2026-12-14T21:48:02.118Z"
     },
     {
       "priceMin": null,
@@ -21351,6 +20440,32 @@
       "onSaleDate": "2026-09-30T07:22:00Z",
       "availability": null,
       "firstSeen": "2026-09-30T10:47:45.124Z"
+    },
+    {
+      "priceMin": null,
+      "priceMax": null,
+      "currency": null,
+      "lat": 52.50738,
+      "lon": 13.37218,
+      "id": "tm-Z698xZC2Z1kOZ_7e6",
+      "title": "Bekir Develi – Fâni But Funny",
+      "bands": [
+        "Bekir Develi",
+        "PUNCH L!NE Club Berlin"
+      ],
+      "date": "2027-01-22",
+      "time": "19:30",
+      "venue": "PUNCH L!NE Club Berlin",
+      "city": "Berlin",
+      "country": "DE",
+      "genre": "Rock",
+      "subGenre": "Pop",
+      "url": "https://www.ticketmaster.de/event/bekir-develi--fani-but-funny-tickets/800644087?language=en-us",
+      "image": "https://s1.ticketm.net/dam/a/0f3/4f544908-9ed4-43e6-967f-0a73c05800f3_RETINA_PORTRAIT_16_9.jpg",
+      "isFestival": false,
+      "onSaleDate": "2026-12-09T15:30:00Z",
+      "availability": null,
+      "firstSeen": "2026-12-14T21:48:02.118Z"
     },
     {
       "priceMin": null,
@@ -21866,6 +20981,32 @@
       "firstSeen": "2026-07-08T21:35:06.551Z"
     },
     {
+      "id": "sk-43352352",
+      "title": "Metal 2 the Masses NI - Heat One. Voodoo, Fri 22nd Jan 2027",
+      "bands": [
+        "Gozer the Traveller",
+        "Talking Knives"
+      ],
+      "date": "2027-01-22",
+      "time": "20:00",
+      "venue": "Voodoo Belfast",
+      "city": "Belfast",
+      "country": "GB",
+      "genre": "Rock",
+      "subGenre": "Metal",
+      "url": "https://www.skiddle.com/whats-on/Belfast/Voodoo-Belfast/Metal-2-the-Masses-NI---Heat-One-Voodoo-Fri-22nd-Jan-2027/43352352/",
+      "image": "https://d31fr2pwly4c4s.cloudfront.net/e/2/2/2491231_5f02c576_metal-2-the-masses-ni-heat-one-voodoo-fri-22nd-jan-2027.jpg",
+      "isFestival": false,
+      "onSaleDate": null,
+      "availability": null,
+      "priceMin": null,
+      "priceMax": null,
+      "currency": "GBP",
+      "lat": 54.5987873,
+      "lon": -5.9317424,
+      "firstSeen": "2026-12-14T21:48:02.118Z"
+    },
+    {
       "priceMin": null,
       "priceMax": null,
       "currency": null,
@@ -22247,7 +21388,8 @@
       "bands": [
         "The Black Dahlia Murder",
         "Auditorium",
-        "John Dee"
+        "John Dee",
+        "Rock, punk og metal på Rockefeller, Sentrum Scene og John Dee"
       ],
       "date": "2027-01-22",
       "time": "19:00",
@@ -22693,31 +21835,6 @@
       "onSaleDate": "2026-07-27T09:00:00Z",
       "availability": null,
       "firstSeen": "2026-07-27T08:20:30.675Z"
-    },
-    {
-      "priceMin": null,
-      "priceMax": null,
-      "currency": null,
-      "lat": 55.8663,
-      "lon": -4.27222,
-      "id": "tm-LvZ18QlyQjP3hBc2rpb7M",
-      "title": "Alien Chicks",
-      "bands": [
-        "Alien Chicks"
-      ],
-      "date": "2027-01-23",
-      "time": "19:00",
-      "venue": "Attic Bar  - Glasgow Garage",
-      "city": "Glasgow",
-      "country": "GB",
-      "genre": "Rock",
-      "subGenre": "Punk",
-      "url": "https://www.universe.com/events/alien-chicks-tickets-2ZH4L1?ref=ticketmaster",
-      "image": "https://images.universe.com/3738e431-34d2-45d5-9885-07874fbaad7f/-/format/jpeg/-/scale_crop/1024x576/center/-/progressive/yes/-/inline/yes/",
-      "isFestival": false,
-      "onSaleDate": "2026-10-09T09:00:00Z",
-      "availability": null,
-      "firstSeen": "2026-12-06T14:02:52.189Z"
     },
     {
       "priceMin": null,
@@ -23605,6 +22722,31 @@
       "onSaleDate": "2026-09-13T09:00:00Z",
       "availability": null,
       "firstSeen": "2026-09-10T09:15:18.083Z"
+    },
+    {
+      "priceMin": null,
+      "priceMax": null,
+      "currency": null,
+      "lat": 51.538624,
+      "lon": -0.142073,
+      "id": "tm-LvZ18QsYp2Y8umUaYLJW2",
+      "title": "KEEF: A TRIBUTE TO KEITH RICHARDS & THE STONES",
+      "bands": [
+        "KEEF: A TRIBUTE TO KEITH RICHARDS & THE STONES"
+      ],
+      "date": "2027-01-23",
+      "time": "18:00",
+      "venue": "Underworld",
+      "city": "London",
+      "country": "GB",
+      "genre": "Rock",
+      "subGenre": "Rock",
+      "url": "https://www.universe.com/events/keef-a-tribute-to-keith-richards-the-stones-tickets-57TNBM?ref=ticketmaster",
+      "image": "https://images.universe.com/25be05e0-3538-4c74-87dd-6af9a73e966d/-/format/jpeg/-/scale_crop/1024x576/center/-/progressive/yes/-/inline/yes/",
+      "isFestival": false,
+      "onSaleDate": "2026-12-11T15:26:55Z",
+      "availability": null,
+      "firstSeen": "2026-12-14T21:48:02.118Z"
     },
     {
       "priceMin": null,
@@ -24682,31 +23824,6 @@
       "onSaleDate": "2026-05-22T09:00:00Z",
       "availability": null,
       "firstSeen": "2026-12-07T16:28:36.315Z"
-    },
-    {
-      "priceMin": null,
-      "priceMax": null,
-      "currency": null,
-      "lat": 52.952649,
-      "lon": -1.139291,
-      "id": "tm-17u8v0G6GXircer",
-      "title": "Electric Callboy",
-      "bands": [
-        "Electric Callboy"
-      ],
-      "date": "2027-01-24",
-      "time": "18:00",
-      "venue": "Motorpoint Arena Nottingham",
-      "city": "Nottingham",
-      "country": "GB",
-      "genre": "Metal",
-      "subGenre": "Nu-Metal",
-      "url": "https://www.ticketmaster.co.uk/electric-callboy-nottingham-24-01-2027/event/350064CFAC7AD09E",
-      "image": "https://s1.ticketm.net/dam/a/51a/cc08889a-d9f6-4527-9764-91786f47151a_RETINA_PORTRAIT_16_9.jpg",
-      "isFestival": false,
-      "onSaleDate": "2026-06-17T14:00:00Z",
-      "availability": null,
-      "firstSeen": "2026-07-08T21:35:06.551Z"
     },
     {
       "id": "sk-42799286",
@@ -29665,7 +28782,8 @@
       "bands": [
         "Trollfest",
         "Auditorium",
-        "John Dee"
+        "John Dee",
+        "Rock, punk og metal på Rockefeller, Sentrum Scene og John Dee"
       ],
       "date": "2027-01-29",
       "time": "19:00",
@@ -31040,31 +30158,6 @@
       "firstSeen": "2026-12-10T20:24:23.373Z"
     },
     {
-      "id": "sk-43117312",
-      "title": "The Sisters of Murphy in Newcastle",
-      "bands": [
-        "The Sisters of Murphy"
-      ],
-      "date": "2027-01-30",
-      "time": "19:00",
-      "venue": "Think Tank",
-      "city": "NEWCASTLE Upon TYNE",
-      "country": "GB",
-      "genre": "Rock",
-      "subGenre": "Alternative",
-      "url": "https://www.skiddle.com/whats-on/Newcastle-on-Tyne/Think-Tank/The-Sisters-of-Murphy-in-Newcastle/43117312/",
-      "image": "https://d31fr2pwly4c4s.cloudfront.net/5/f/2/2455110_ca3d7d64_the-sisters-of-murphy-in-newcastle.jpg",
-      "isFestival": false,
-      "onSaleDate": null,
-      "availability": null,
-      "priceMin": null,
-      "priceMax": null,
-      "currency": "GBP",
-      "lat": 54.967724,
-      "lon": -1.620632,
-      "firstSeen": "2026-12-13T19:36:15.102Z"
-    },
-    {
       "id": "sk-43122832",
       "title": "Think Lizzy and Black Sabbra",
       "bands": [
@@ -31394,6 +30487,31 @@
       "onSaleDate": "2026-09-18T08:00:00Z",
       "availability": null,
       "firstSeen": "2026-09-14T10:10:49.672Z"
+    },
+    {
+      "priceMin": null,
+      "priceMax": null,
+      "currency": null,
+      "lat": 50.07794,
+      "lon": 19.9438,
+      "id": "tm-Z698xZQpZ1kFZr6oe",
+      "title": "An evening with GIANT SKY - special GIANT SKY and SOUP setlist",
+      "bands": [
+        "Giant Sky"
+      ],
+      "date": "2027-01-31",
+      "time": "20:00",
+      "venue": "Hype Park",
+      "city": "Krakow",
+      "country": "PL",
+      "genre": "Rock",
+      "subGenre": "Progressive Rock",
+      "url": "https://www.ticketmaster.pl/event/an-evening-with-giant-sky-special-giant-sky-and-soup-setlist-tickets/200787442?language=en-us",
+      "image": "https://s1.ticketm.net/dam/a/afa/d00184e9-a653-41ee-96ef-eee1a55a9afa_RETINA_PORTRAIT_16_9.jpg",
+      "isFestival": false,
+      "onSaleDate": "2026-12-14T13:52:00Z",
+      "availability": null,
+      "firstSeen": "2026-12-14T21:48:02.118Z"
     },
     {
       "priceMin": null,
@@ -32086,31 +31204,6 @@
       "priceMin": null,
       "priceMax": null,
       "currency": null,
-      "lat": null,
-      "lon": null,
-      "id": "tm-LvZ18QmEe40CLry_BEoI6",
-      "title": "WONK UNIT/GOOBER PATROL & more",
-      "bands": [
-        "Wonk Unit"
-      ],
-      "date": "2027-01-31",
-      "time": "14:00",
-      "venue": "Signature Brew Blackhorse Road",
-      "city": "London",
-      "country": "GB",
-      "genre": "Rock",
-      "subGenre": "Punk",
-      "url": "https://www.universe.com/events/wonk-unit-goober-patrol-more-tickets-3G426V?ref=ticketmaster",
-      "image": "https://images.universe.com/c96e2849-0cfd-4a13-9518-c22a034b422a/-/format/jpeg/-/scale_crop/1024x576/center/-/progressive/yes/-/inline/yes/",
-      "isFestival": false,
-      "onSaleDate": "2026-11-03T11:15:33Z",
-      "availability": null,
-      "firstSeen": "2026-12-11T21:31:52.883Z"
-    },
-    {
-      "priceMin": null,
-      "priceMax": null,
-      "currency": null,
       "lat": 55.864584,
       "lon": -4.299682,
       "id": "tm-1AUZkfsGkdJIbCK",
@@ -32464,6 +31557,31 @@
       "onSaleDate": "2026-06-23T13:00:00Z",
       "availability": null,
       "firstSeen": "2026-07-08T21:35:06.551Z"
+    },
+    {
+      "id": "sk-43361412",
+      "title": "Robert Brian & Paolo \"Uzo\" Valli Drum Clinic",
+      "bands": [
+        "Robert Brian"
+      ],
+      "date": "2027-02-01",
+      "time": "19:00",
+      "venue": "Loop Venue",
+      "city": "Shrewsbury",
+      "country": "GB",
+      "genre": "Rock",
+      "subGenre": "Nu Metal",
+      "url": "https://www.skiddle.com/whats-on/Shrewsbury/Loop-Venue/Robert-Brian--Paolo-Uzo-Valli-Drum-Clinic/43361412/",
+      "image": "https://d31fr2pwly4c4s.cloudfront.net/e/e/3/2493213_35237360_Robert-Brian---Paolo--Uzo--Valli-Drum-Clinic.jpg",
+      "isFestival": false,
+      "onSaleDate": null,
+      "availability": null,
+      "priceMin": null,
+      "priceMax": null,
+      "currency": "GBP",
+      "lat": 52.7121414,
+      "lon": -2.7503753,
+      "firstSeen": "2026-12-14T21:48:02.118Z"
     },
     {
       "priceMin": null,
@@ -35858,7 +34976,8 @@
       "bands": [
         "Shades of Dire Straits",
         "Auditorium",
-        "John Dee"
+        "John Dee",
+        "Rock, punk og metal på Rockefeller, Sentrum Scene og John Dee"
       ],
       "date": "2027-02-05",
       "time": "19:00",
@@ -36153,6 +35272,31 @@
       "onSaleDate": "2026-09-14T07:48:04Z",
       "availability": null,
       "firstSeen": "2026-12-13T19:36:15.102Z"
+    },
+    {
+      "priceMin": null,
+      "priceMax": null,
+      "currency": null,
+      "lat": 55.862637,
+      "lon": -4.265037,
+      "id": "tm-LvZ18QOnzb1mjoZvGZaF8",
+      "title": "¡Forward, Russia!",
+      "bands": [
+        "¡Forward, Russia!"
+      ],
+      "date": "2027-02-06",
+      "time": "19:30",
+      "venue": "King Tuts Wah Wah Hut",
+      "city": "Glasgow",
+      "country": "GB",
+      "genre": "Rock",
+      "subGenre": "Alternative Rock",
+      "url": "https://www.universe.com/events/forward-russia-tickets-DRXC4N?ref=ticketmaster",
+      "image": "https://images.universe.com/34818ffe-67ac-4dbe-ac6b-ccab298a31dd/-/format/jpeg/-/scale_crop/1024x576/center/-/progressive/yes/-/inline/yes/",
+      "isFestival": false,
+      "onSaleDate": "2026-05-20T09:00:00Z",
+      "availability": null,
+      "firstSeen": "2026-12-14T21:48:02.118Z"
     },
     {
       "id": "sk-42732883",
@@ -36888,6 +36032,31 @@
       "firstSeen": "2026-09-16T09:34:31.917Z"
     },
     {
+      "priceMin": null,
+      "priceMax": null,
+      "currency": null,
+      "lat": 53.809656,
+      "lon": -1.570275,
+      "id": "tm-LvZ18QPIbRLwTe1l-bEwk",
+      "title": "Future Of The Left",
+      "bands": [
+        "Future of the Left"
+      ],
+      "date": "2027-02-06",
+      "time": "19:30",
+      "venue": "Brudenell Social Club",
+      "city": "Leeds",
+      "country": "GB",
+      "genre": "Rock",
+      "subGenre": "Pop",
+      "url": "https://www.universe.com/events/future-of-the-left-tickets-4B0768?ref=ticketmaster",
+      "image": "https://images.universe.com/51acd34f-3bcf-4bbf-86c3-f9a0383271c9/-/resize/1200x/-/crop/1200x1200/0,0/-/format/jpeg/-/scale_crop/1024x576/center/-/progressive/yes/-/inline/yes/",
+      "isFestival": false,
+      "onSaleDate": "2026-07-17T11:57:49Z",
+      "availability": null,
+      "firstSeen": "2026-12-14T21:48:02.118Z"
+    },
+    {
       "id": "sk-42665049",
       "title": "Golden Years 60's Day Fest w/ Who's Next, Kast Off Kinks + more!",
       "bands": [
@@ -37273,6 +36442,32 @@
       "firstSeen": "2026-12-13T19:36:15.102Z"
     },
     {
+      "priceMin": null,
+      "priceMax": null,
+      "currency": null,
+      "lat": null,
+      "lon": null,
+      "id": "tm-LvZ18QOGp6CuObYvqUv41",
+      "title": "MEGADETH UK + BRIAN MAIDEN",
+      "bands": [
+        "Megadeth UK",
+        "Brian Maiden"
+      ],
+      "date": "2027-02-06",
+      "time": "20:00",
+      "venue": "Cart & Horses",
+      "city": "London",
+      "country": "GB",
+      "genre": "Rock",
+      "subGenre": "Rock",
+      "url": "https://www.universe.com/events/megadeth-uk-brian-maiden-tickets-5JPNTB?ref=ticketmaster",
+      "image": "https://images.universe.com/06a27853-f445-4213-8912-04c890774526/-/format/jpeg/-/scale_crop/1024x576/center/-/progressive/yes/-/inline/yes/",
+      "isFestival": false,
+      "onSaleDate": "2026-05-12T12:00:00Z",
+      "availability": null,
+      "firstSeen": "2026-12-14T21:48:02.118Z"
+    },
+    {
       "id": "sk-43234341",
       "title": "Meteora | Evanescent |PARISH 2027 |",
       "bands": [
@@ -37354,12 +36549,37 @@
       "priceMin": null,
       "priceMax": null,
       "currency": null,
+      "lat": 52.236412,
+      "lon": -0.894129,
+      "id": "tm-G5vHZbgDFTEoX",
+      "title": "Queen of the Night - A Tribute to Whitney Houston",
+      "bands": [
+        "Whitney Queen of the Night"
+      ],
+      "date": "2027-02-06",
+      "time": "19:30",
+      "venue": "Royal and Derngate",
+      "city": "Northampton",
+      "country": "GB",
+      "genre": "Rock",
+      "subGenre": "Pop",
+      "url": "https://www.ticketmaster.co.uk/queen-of-the-night-a-tribute-northampton-06-02-2027/event/1F00635EC8FE747E",
+      "image": "https://s1.ticketm.net/dam/a/a83/85411686-97e8-4e24-a82a-f69c09ae5a83_RETINA_PORTRAIT_16_9.jpg",
+      "isFestival": false,
+      "onSaleDate": "2025-11-21T10:00:00Z",
+      "availability": null,
+      "firstSeen": "2026-12-14T21:48:02.118Z"
+    },
+    {
+      "priceMin": null,
+      "priceMax": null,
+      "currency": null,
       "lat": 46.066042,
       "lon": 8.259491,
       "id": "tm-ZG9rmIYnyZ17dd",
-      "title": "QUEEN MANIA",
+      "title": "QUEENMANIA",
       "bands": [
-        "Queen Mania"
+        "QueenMania"
       ],
       "date": "2027-02-06",
       "time": "21:00",
@@ -37481,6 +36701,31 @@
       "onSaleDate": "2026-07-03T09:00:00Z",
       "availability": null,
       "firstSeen": "2026-12-13T19:36:15.102Z"
+    },
+    {
+      "priceMin": null,
+      "priceMax": null,
+      "currency": null,
+      "lat": 53.401223,
+      "lon": -2.969705,
+      "id": "tm-G5vHZ_GTyaCbH",
+      "title": "The Classic Rock Show",
+      "bands": [
+        "Classic Rock Show"
+      ],
+      "date": "2027-02-06",
+      "time": "20:00",
+      "venue": "Liverpool Philharmonic Hall",
+      "city": "Liverpool",
+      "country": "GB",
+      "genre": "Rock",
+      "subGenre": "Pop",
+      "url": "https://www.ticketmaster.co.uk/the-classic-rock-show-liverpool-06-02-2027/event/1F0064CFF924E63C",
+      "image": "https://s1.ticketm.net/dam/a/831/b666e6af-043c-40e4-abfe-7c00d5a37831_1752841_RETINA_PORTRAIT_16_9.jpg",
+      "isFestival": false,
+      "onSaleDate": "2026-06-19T09:00:00Z",
+      "availability": null,
+      "firstSeen": "2026-12-14T21:48:02.118Z"
     },
     {
       "priceMin": null,
@@ -37687,6 +36932,33 @@
       "priceMin": null,
       "priceMax": null,
       "currency": null,
+      "lat": 51.475524,
+      "lon": -0.03838,
+      "id": "tm-LvZ18QY9F3EsW-Ky_gIB0",
+      "title": "Calling All Captains",
+      "bands": [
+        "Calling All Captains",
+        "Chief State",
+        "Spare Kid"
+      ],
+      "date": "2027-02-07",
+      "time": "18:00",
+      "venue": "New Cross Inn",
+      "city": "London",
+      "country": "GB",
+      "genre": "Rock",
+      "subGenre": "Pop Punk",
+      "url": "https://www.universe.com/events/calling-all-captains-tickets-B1J965?ref=ticketmaster",
+      "image": "https://s1.ticketm.net/dam/a/060/ee157491-0a43-4d4d-9e59-18cfb1f9b060_RETINA_PORTRAIT_16_9.jpg",
+      "isFestival": false,
+      "onSaleDate": "2026-11-24T17:24:25Z",
+      "availability": null,
+      "firstSeen": "2026-12-14T21:48:02.118Z"
+    },
+    {
+      "priceMin": null,
+      "priceMax": null,
+      "currency": null,
       "lat": null,
       "lon": null,
       "id": "tm-LvZ18QtB3fyj4mt7DFRcF",
@@ -37732,6 +37004,31 @@
       "onSaleDate": "2026-10-16T09:00:00Z",
       "availability": null,
       "firstSeen": "2026-10-14T09:49:09.835Z"
+    },
+    {
+      "priceMin": null,
+      "priceMax": null,
+      "currency": null,
+      "lat": 53.485235,
+      "lon": -2.234389,
+      "id": "tm-LvZ18QccGwx3gqKtid4jS",
+      "title": "Choir! Choir! Choir!",
+      "bands": [
+        "Choir! Choir! Choir!"
+      ],
+      "date": "2027-02-07",
+      "time": "19:00",
+      "venue": "Band On The Wall.",
+      "city": "Manchester",
+      "country": "GB",
+      "genre": "Rock",
+      "subGenre": "Pop",
+      "url": "https://www.universe.com/events/choir-choir-choir-tickets-MWNVT1?ref=ticketmaster",
+      "image": "https://s1.ticketm.net/dam/a/536/29344ded-a5f3-41ff-b7f9-fb8ee165a536_RETINA_PORTRAIT_16_9.jpg",
+      "isFestival": false,
+      "onSaleDate": "2026-10-23T12:30:00Z",
+      "availability": null,
+      "firstSeen": "2026-12-14T21:48:02.118Z"
     },
     {
       "priceMin": null,
@@ -37786,6 +37083,31 @@
       "onSaleDate": "2026-09-25T08:00:00Z",
       "availability": null,
       "firstSeen": "2026-09-24T09:36:44.535Z"
+    },
+    {
+      "priceMin": null,
+      "priceMax": null,
+      "currency": null,
+      "lat": 51.538624,
+      "lon": -0.142073,
+      "id": "tm-LvZ18QtfWuCD_kAUdVvnV",
+      "title": "Fake Names",
+      "bands": [
+        "Fake Names"
+      ],
+      "date": "2027-02-07",
+      "time": "18:00",
+      "venue": "Underworld",
+      "city": "London",
+      "country": "GB",
+      "genre": "Rock",
+      "subGenre": "Punk",
+      "url": "https://www.universe.com/events/fake-names-tickets-GNJK39?ref=ticketmaster",
+      "image": "https://s1.ticketm.net/dam/a/935/c1d96caa-f1f0-489f-893e-b6e258806935_RETINA_PORTRAIT_16_9.jpg",
+      "isFestival": false,
+      "onSaleDate": "2026-09-02T15:00:00Z",
+      "availability": null,
+      "firstSeen": "2026-12-14T21:48:02.118Z"
     },
     {
       "priceMin": null,
@@ -37998,6 +37320,31 @@
       "firstSeen": "2026-10-30T11:04:27.100Z"
     },
     {
+      "priceMin": null,
+      "priceMax": null,
+      "currency": null,
+      "lat": 53.478402,
+      "lon": -2.248891,
+      "id": "tm-G5vHZ_oSVR3w8",
+      "title": "Jake Bugg",
+      "bands": [
+        "Jake Bugg"
+      ],
+      "date": "2027-02-07",
+      "time": "19:00",
+      "venue": "Albert Hall",
+      "city": "Manchester",
+      "country": "GB",
+      "genre": "Rock",
+      "subGenre": "Pop",
+      "url": "https://www.ticketmaster.co.uk/jake-bugg-manchester-07-02-2027/event/1F00651CF4BD2C90",
+      "image": "https://s1.ticketm.net/dam/a/3e3/cea72cc3-11c4-4dbf-8195-185f891793e3_RETINA_PORTRAIT_16_9.jpg",
+      "isFestival": false,
+      "onSaleDate": null,
+      "availability": "soldout",
+      "firstSeen": "2026-12-14T21:48:02.118Z"
+    },
+    {
       "id": "sk-43260004",
       "title": "James Allen (Glasvegas) : Album Launch Show",
       "bands": [
@@ -38073,6 +37420,33 @@
       "onSaleDate": "2026-10-30T10:00:00Z",
       "availability": null,
       "firstSeen": "2026-10-27T10:06:15.613Z"
+    },
+    {
+      "priceMin": null,
+      "priceMax": null,
+      "currency": null,
+      "lat": 51.449421,
+      "lon": -2.57244,
+      "id": "tm-17u8v0G6uLKHTmc",
+      "title": "Massive Wagons & Terrorvision - the Roar of the Roses Tour",
+      "bands": [
+        "Massive Wagons",
+        "Terrorvision",
+        "The Virginmarys"
+      ],
+      "date": "2027-02-07",
+      "time": "18:30",
+      "venue": "Prospect (Bristol)",
+      "city": "Bristol",
+      "country": "GB",
+      "genre": "Rock",
+      "subGenre": "Pop",
+      "url": "https://www.ticketmaster.co.uk/massive-wagons-terrorvision-the-roar-of-bristol-07-02-2027/event/350064D7D3F3FBAD",
+      "image": "https://s1.ticketm.net/dam/a/66c/39116707-dbcb-41e5-b6c9-9f1247ae666c_RETINA_PORTRAIT_16_9.jpg",
+      "isFestival": false,
+      "onSaleDate": "2026-07-03T09:00:00Z",
+      "availability": null,
+      "firstSeen": "2026-12-14T21:48:02.118Z"
     },
     {
       "priceMin": null,
@@ -38232,6 +37606,56 @@
       "priceMin": null,
       "priceMax": null,
       "currency": null,
+      "lat": 53.474109,
+      "lon": -2.238335,
+      "id": "tm-LvZ18QlfCH980MO5APOdd",
+      "title": "SOAK",
+      "bands": [
+        "Soak"
+      ],
+      "date": "2027-02-07",
+      "time": "19:00",
+      "venue": "YES (Pink Room)",
+      "city": "Manchester",
+      "country": "GB",
+      "genre": "Rock",
+      "subGenre": "Pop",
+      "url": "https://www.universe.com/events/soak-tickets-2TPKBC?ref=ticketmaster",
+      "image": "https://s1.ticketm.net/dam/a/4ac/bd104160-634c-41f2-a579-a55f4c34f4ac_RETINA_PORTRAIT_16_9.jpg",
+      "isFestival": false,
+      "onSaleDate": "2026-10-02T09:00:00Z",
+      "availability": null,
+      "firstSeen": "2026-12-14T21:48:02.118Z"
+    },
+    {
+      "priceMin": null,
+      "priceMax": null,
+      "currency": null,
+      "lat": 54.59266713,
+      "lon": -5.92730641,
+      "id": "tm-17CZv0G6GCSGe_n",
+      "title": "South Arcade",
+      "bands": [
+        "South Arcade"
+      ],
+      "date": "2027-02-07",
+      "time": "19:00",
+      "venue": "The Limelight 1",
+      "city": "Belfast",
+      "country": "GB",
+      "genre": "Rock",
+      "subGenre": "Alternative Rock",
+      "url": "https://www.ticketmaster.ie/south-arcade-belfast-07-02-2027/event/380064C3B330266A",
+      "image": "https://s1.ticketm.net/dam/a/5fc/9a5cb00f-cd0c-4d72-8dec-b8c882c1f5fc_RETINA_PORTRAIT_16_9.jpg",
+      "isFestival": false,
+      "onSaleDate": "2026-06-19T09:00:00Z",
+      "availability": null,
+      "firstSeen": "2026-12-14T21:48:02.118Z"
+    },
+    {
+      "priceMin": null,
+      "priceMax": null,
+      "currency": null,
       "lat": 55.66799,
       "lon": 12.54424,
       "id": "tm-Z698xZC4Z16vekFf0J",
@@ -38252,6 +37676,32 @@
       "onSaleDate": "2026-10-09T08:00:00Z",
       "availability": null,
       "firstSeen": "2026-10-06T11:34:46.496Z"
+    },
+    {
+      "priceMin": null,
+      "priceMax": null,
+      "currency": null,
+      "lat": 53.809656,
+      "lon": -1.570275,
+      "id": "tm-LvZ18QmIX8nEUIEzzU8Q0",
+      "title": "The Early November + The Spill Canvas (Acoustic)",
+      "bands": [
+        "The Early November",
+        "The Spill Canvas"
+      ],
+      "date": "2027-02-07",
+      "time": "19:00",
+      "venue": "Brudenell Social Club",
+      "city": "Leeds",
+      "country": "GB",
+      "genre": "Rock",
+      "subGenre": "Alternative Rock",
+      "url": "https://www.universe.com/events/the-early-november-the-spill-canvas-acoustic-tickets-DC5ZT2?ref=ticketmaster",
+      "image": "https://s1.ticketm.net/dam/a/975/3662c338-803c-4461-ab1d-f8a4b9e6e975_RETINA_PORTRAIT_16_9.jpg",
+      "isFestival": false,
+      "onSaleDate": "2026-11-03T20:04:18Z",
+      "availability": null,
+      "firstSeen": "2026-12-14T21:48:02.118Z"
     },
     {
       "priceMin": null,
@@ -38304,6 +37754,32 @@
       "onSaleDate": "2026-11-10T14:00:00Z",
       "availability": null,
       "firstSeen": "2026-11-11T12:15:20.274Z"
+    },
+    {
+      "priceMin": null,
+      "priceMax": null,
+      "currency": null,
+      "lat": 50.8989811,
+      "lon": -1.4004633,
+      "id": "tm-LvZ18QlRPIwD5_jbOKbNX",
+      "title": "Zopp + Z Machine",
+      "bands": [
+        "Zopp",
+        "Z Machine"
+      ],
+      "date": "2027-02-07",
+      "time": "19:00",
+      "venue": "Southampton 1865",
+      "city": "Southampton",
+      "country": "GB",
+      "genre": "Rock",
+      "subGenre": "Progressive Rock",
+      "url": "https://www.universe.com/events/zopp-z-machine-tickets-FXWYGC?ref=ticketmaster",
+      "image": "https://images.universe.com/26cc7e06-f256-4f2b-87f0-2793982152ed/-/format/jpeg/-/scale_crop/1024x576/center/-/progressive/yes/-/inline/yes/",
+      "isFestival": false,
+      "onSaleDate": "2026-09-29T16:21:55Z",
+      "availability": null,
+      "firstSeen": "2026-12-14T21:48:02.118Z"
     },
     {
       "priceMin": null,
@@ -39183,7 +38659,8 @@
       "bands": [
         "Catch Your Breath",
         "Auditorium",
-        "John Dee"
+        "John Dee",
+        "Rock, punk og metal på Rockefeller, Sentrum Scene og John Dee"
       ],
       "date": "2027-02-10",
       "time": "18:00",
@@ -39792,6 +39269,32 @@
       "priceMin": null,
       "priceMax": null,
       "currency": null,
+      "lat": 52.31778,
+      "lon": 4.93636,
+      "id": "tm-Z698xZbpZ1kJoZEoE",
+      "title": "Deep Purple | Vinyl Room Package",
+      "bands": [
+        "Deep Purple",
+        "Ziggo Dome Premium"
+      ],
+      "date": "2027-02-11",
+      "time": "20:01",
+      "venue": "Ziggo Dome Club",
+      "city": "Amsterdam",
+      "country": "NL",
+      "genre": "Rock",
+      "subGenre": "Pop",
+      "url": "https://www.ticketmaster.nl/event/deep-purple-%7C-vinyl-room-package-tickets/991027467?language=en-us",
+      "image": "https://s1.ticketm.net/dam/a/000/4a939414-8fc8-4390-b5a0-6a8e956b2000_RETINA_PORTRAIT_16_9.jpg",
+      "isFestival": false,
+      "onSaleDate": "2026-10-01T14:03:00Z",
+      "availability": null,
+      "firstSeen": "2026-12-14T21:48:02.118Z"
+    },
+    {
+      "priceMin": null,
+      "priceMax": null,
+      "currency": null,
       "lat": 50.06804,
       "lon": 19.90833,
       "id": "tm-Z698xZQpZ16v8o-xk8",
@@ -39968,6 +39471,31 @@
       "onSaleDate": "2026-12-04T10:00:00Z",
       "availability": null,
       "firstSeen": "2026-12-05T13:54:10.156Z"
+    },
+    {
+      "priceMin": null,
+      "priceMax": null,
+      "currency": null,
+      "lat": 51.55658,
+      "lon": -0.05597,
+      "id": "tm-LvZ18QwZvsEabc7B22c1B",
+      "title": "Opensight",
+      "bands": [
+        "Opensight"
+      ],
+      "date": "2027-02-11",
+      "time": "19:00",
+      "venue": "Blondies",
+      "city": "London",
+      "country": "GB",
+      "genre": "Metal",
+      "subGenre": "Metal",
+      "url": "https://www.universe.com/events/opensight-tickets-SHL1JN?ref=ticketmaster",
+      "image": "https://images.universe.com/784858d5-cb6a-4a3f-826a-2b2eae0bc208/-/format/jpeg/-/scale_crop/1024x576/center/-/progressive/yes/-/inline/yes/",
+      "isFestival": false,
+      "onSaleDate": "2026-12-14T17:00:00Z",
+      "availability": null,
+      "firstSeen": "2026-12-14T21:48:02.118Z"
     },
     {
       "priceMin": null,
@@ -41284,6 +40812,31 @@
       "priceMin": null,
       "priceMax": null,
       "currency": null,
+      "lat": 50.92518,
+      "lon": 6.96456,
+      "id": "tm-Z698xZC2Z16vCF3dbP",
+      "title": "Alex Sampson | PRIORITY BOARDING Upgrade (No Ticket)",
+      "bands": [
+        "Alex Sampson"
+      ],
+      "date": "2027-02-13",
+      "time": "21:00",
+      "venue": null,
+      "city": "Cologne",
+      "country": "DE",
+      "genre": "Rock",
+      "subGenre": "Pop",
+      "url": "https://www.ticketmaster.de/event/alex-sampson-%7C-priority-boarding-upgrade-no-ticket--tickets/1388483625?language=en-us",
+      "image": "https://s1.ticketm.net/dam/a/d2d/7bfbe170-e409-472b-86da-602f09041d2d_RETINA_PORTRAIT_16_9.jpg",
+      "isFestival": false,
+      "onSaleDate": "2026-11-14T09:00:00Z",
+      "availability": null,
+      "firstSeen": "2026-12-14T21:48:02.118Z"
+    },
+    {
+      "priceMin": null,
+      "priceMax": null,
+      "currency": null,
       "lat": 58.41323,
       "lon": 15.61516,
       "id": "tm-Z698xZq2Z16vfyQFqy",
@@ -41911,6 +41464,33 @@
       "firstSeen": "2026-11-02T12:56:30.824Z"
     },
     {
+      "id": "sk-43363525",
+      "title": "Not One Step Back 4",
+      "bands": [
+        "Structure Moderne",
+        "HOLY POPES",
+        "Scared Little Toaster"
+      ],
+      "date": "2027-02-13",
+      "time": "15:00",
+      "venue": "Club Cheek",
+      "city": "London",
+      "country": "GB",
+      "genre": "Alternative",
+      "subGenre": "Punk",
+      "url": "https://www.skiddle.com/whats-on/London/Club-Cheek/Not-One-Step-Back-4/43363525/",
+      "image": "https://d1plawd8huk6hh.cloudfront.net/assets/default400.png",
+      "isFestival": false,
+      "onSaleDate": null,
+      "availability": null,
+      "priceMin": null,
+      "priceMax": null,
+      "currency": "GBP",
+      "lat": 51.4634966,
+      "lon": -0.1074263,
+      "firstSeen": "2026-12-14T21:48:02.118Z"
+    },
+    {
       "priceMin": null,
       "priceMax": null,
       "currency": null,
@@ -42218,6 +41798,31 @@
       "onSaleDate": "2026-11-06T09:00:00Z",
       "availability": null,
       "firstSeen": "2026-10-30T11:04:27.100Z"
+    },
+    {
+      "priceMin": null,
+      "priceMax": null,
+      "currency": null,
+      "lat": 52.49918,
+      "lon": 13.44514,
+      "id": "tm-Z698xZC2Z16v7y0bZP",
+      "title": "Alex Sampson | PRIORITY BOARDING Upgrade (No Ticket)",
+      "bands": [
+        "Alex Sampson"
+      ],
+      "date": "2027-02-14",
+      "time": "20:00",
+      "venue": null,
+      "city": "Berlin",
+      "country": "DE",
+      "genre": "Rock",
+      "subGenre": "Pop",
+      "url": "https://www.ticketmaster.de/event/alex-sampson-%7C-priority-boarding-upgrade-no-ticket--tickets/1139918025?language=en-us",
+      "image": "https://s1.ticketm.net/dam/a/d2d/7bfbe170-e409-472b-86da-602f09041d2d_RETINA_PORTRAIT_16_9.jpg",
+      "isFestival": false,
+      "onSaleDate": "2026-12-14T09:00:00Z",
+      "availability": null,
+      "firstSeen": "2026-12-14T21:48:02.118Z"
     },
     {
       "priceMin": null,
@@ -44870,7 +44475,8 @@
       "bands": [
         "The Flower Kings",
         "Auditorium",
-        "John Dee"
+        "John Dee",
+        "Rock, punk og metal på Rockefeller, Sentrum Scene og John Dee"
       ],
       "date": "2027-02-18",
       "time": "19:00",
@@ -45177,7 +44783,7 @@
         "Bury Tomorrow"
       ],
       "date": "2027-02-19",
-      "time": "18:30",
+      "time": "17:30",
       "venue": "Rock City",
       "city": "Nottingham",
       "country": "GB",
@@ -46390,7 +45996,8 @@
         "Brymir",
         "Pridian",
         "Auditorium",
-        "John Dee"
+        "John Dee",
+        "Rock, punk og metal på Rockefeller, Sentrum Scene og John Dee"
       ],
       "date": "2027-02-20",
       "time": "19:00",
@@ -48053,7 +47660,7 @@
       "country": "FI",
       "genre": "Rock",
       "subGenre": null,
-      "url": "https://www.songkick.com/concerts/43191256-lamb-of-god-at-veikkaus-arena?utm_campaign=attendance&utm_content=ZD0yNDYxMzg4JnU9MTg3NTMwMDI3&utm_medium=feed&utm_source=ical",
+      "url": "https://www.songkick.com/concerts/43191256-lamb-of-god-at-veikkaus-arena?utm_campaign=attendance&utm_content=ZD0yNDYxMzg5JnU9MTg3NTMwMDI3&utm_medium=feed&utm_source=ical",
       "image": null,
       "isFestival": false,
       "onSaleDate": null,
@@ -48270,6 +47877,31 @@
       "lat": 53.476861,
       "lon": -2.239095,
       "firstSeen": "2026-12-13T19:36:15.102Z"
+    },
+    {
+      "priceMin": null,
+      "priceMax": null,
+      "currency": null,
+      "lat": 48.20339,
+      "lon": 16.38947,
+      "id": "tm-Z698xZ5rZ16vvMFFFK",
+      "title": "Brighter Death Now, Trepaneringsritualen, Arcana",
+      "bands": [
+        "BRIGHTER DEATH NOW, TREPANERINGSRITUALEN, ARCANA"
+      ],
+      "date": "2027-02-23",
+      "time": "19:00",
+      "venue": null,
+      "city": "Vienna",
+      "country": "AT",
+      "genre": "Rock",
+      "subGenre": "Hard Rock",
+      "url": "https://www.ticketmaster.at/event/brighter-death-now-trepaneringsritualen-arcana-tickets/1077208213?language=en-us",
+      "image": "https://s1.ticketm.net/dam/c/e7c/86478562-7218-4e8f-b9d4-8080fe168e7c_105581_RECOMENDATION_16_9.jpg",
+      "isFestival": false,
+      "onSaleDate": "2026-12-14T08:00:00Z",
+      "availability": null,
+      "firstSeen": "2026-12-14T21:48:02.118Z"
     },
     {
       "priceMin": null,
@@ -49095,7 +48727,8 @@
         "Denial of Life",
         "Dethroned",
         "Auditorium",
-        "John Dee"
+        "John Dee",
+        "Rock, punk og metal på Rockefeller, Sentrum Scene og John Dee"
       ],
       "date": "2027-02-24",
       "time": "18:00",
@@ -50155,7 +49788,8 @@
       "bands": [
         "Johndoe",
         "Auditorium",
-        "John Dee"
+        "John Dee",
+        "Rock, punk og metal på Rockefeller, Sentrum Scene og John Dee"
       ],
       "date": "2027-02-26",
       "time": "19:00",
@@ -50459,7 +50093,8 @@
         "Rammsund",
         "Staal",
         "Auditorium",
-        "Sentrum Scene"
+        "Sentrum Scene",
+        "Rock, punk og metal på Rockefeller, Sentrum Scene og John Dee"
       ],
       "date": "2027-02-26",
       "time": "19:00",
@@ -52104,7 +51739,8 @@
       "bands": [
         "Mandalai Lamas",
         "Auditorium",
-        "John Dee"
+        "John Dee",
+        "Rock, punk og metal på Rockefeller, Sentrum Scene og John Dee"
       ],
       "date": "2027-02-28",
       "time": "19:00",
@@ -52483,7 +52119,8 @@
       "bands": [
         "KALEO",
         "Auditorium",
-        "Sentrum Scene"
+        "Sentrum Scene",
+        "Rock, punk og metal på Rockefeller, Sentrum Scene og John Dee"
       ],
       "date": "2027-03-01",
       "time": "19:00",
@@ -52638,7 +52275,8 @@
       "bands": [
         "Dead Poet Society",
         "Auditorium",
-        "John Dee"
+        "John Dee",
+        "Rock, punk og metal på Rockefeller, Sentrum Scene og John Dee"
       ],
       "date": "2027-03-02",
       "time": "19:00",
@@ -52815,7 +52453,8 @@
       "bands": [
         "KALEO",
         "Auditorium",
-        "Sentrum Scene"
+        "Sentrum Scene",
+        "Rock, punk og metal på Rockefeller, Sentrum Scene og John Dee"
       ],
       "date": "2027-03-02",
       "time": "19:00",
@@ -56872,7 +56511,8 @@
       "bands": [
         "Saxon",
         "Auditorium",
-        "Sentrum Scene"
+        "Sentrum Scene",
+        "Rock, punk og metal på Rockefeller, Sentrum Scene og John Dee"
       ],
       "date": "2027-03-08",
       "time": "19:00",
@@ -63865,9 +63505,9 @@
       "lat": 45.820335,
       "lon": 10.076054,
       "id": "tm-ZG9rmIYnyZ1dda",
-      "title": "QUEEN MANIA",
+      "title": "QUEENMANIA",
       "bands": [
-        "Queen Mania"
+        "QueenMania"
       ],
       "date": "2027-03-19",
       "time": "21:00",
@@ -64303,7 +63943,8 @@
       "bands": [
         "Bokassa",
         "Auditorium",
-        "Rockefeller Scene"
+        "Rockefeller Scene",
+        "Rock, punk og metal på Rockefeller, Sentrum Scene og John Dee"
       ],
       "date": "2027-03-20",
       "time": "19:00",
@@ -66492,7 +66133,7 @@
       "lat": 51.89769786,
       "lon": -8.4648639,
       "id": "tm-1AvOZ_bGklofr-c",
-      "title": "Bjorn Again",
+      "title": "Björn Again",
       "bands": [
         "Bjorn Again"
       ],
@@ -66723,7 +66364,8 @@
         "Melting Brain Club",
         "Häxer",
         "Myrvandrer",
-        "Blodmaane"
+        "Blodmaane",
+        "Rock, punk og metal på Rockefeller, Sentrum Scene og John Dee"
       ],
       "date": "2027-03-25",
       "time": null,
@@ -66750,7 +66392,8 @@
       "bands": [
         "Inferno Metal Festival",
         "Auditorium",
-        "Rockefeller Scene"
+        "Rockefeller Scene",
+        "Rock, punk og metal på Rockefeller, Sentrum Scene og John Dee"
       ],
       "date": "2027-03-25",
       "time": "16:00",
@@ -67055,7 +66698,8 @@
       "bands": [
         "Inferno Metal Festival",
         "Auditorium",
-        "Rockefeller Scene"
+        "Rockefeller Scene",
+        "Rock, punk og metal på Rockefeller, Sentrum Scene og John Dee"
       ],
       "date": "2027-03-26",
       "time": "16:00",
@@ -67710,7 +67354,8 @@
       "bands": [
         "Inferno Metal Festival",
         "Auditorium",
-        "Rockefeller Scene"
+        "Rockefeller Scene",
+        "Rock, punk og metal på Rockefeller, Sentrum Scene og John Dee"
       ],
       "date": "2027-03-27",
       "time": "16:00",
@@ -68165,7 +67810,8 @@
       "bands": [
         "Inferno Metal Festival",
         "Auditorium",
-        "Rockefeller Scene"
+        "Rockefeller Scene",
+        "Rock, punk og metal på Rockefeller, Sentrum Scene og John Dee"
       ],
       "date": "2027-03-28",
       "time": "16:00",
@@ -68847,6 +68493,31 @@
       "priceMin": null,
       "priceMax": null,
       "currency": null,
+      "lat": 50.06568,
+      "lon": 14.40768,
+      "id": "tm-Z698xZu0Z16v-fGsjx",
+      "title": "Luicidal",
+      "bands": [
+        "Luicidal"
+      ],
+      "date": "2027-03-31",
+      "time": "19:00",
+      "venue": "SUBZERO",
+      "city": "Praha 5",
+      "country": "CZ",
+      "genre": "Rock",
+      "subGenre": "Pop",
+      "url": "https://www.ticketmaster.cz/event/luicidal-tickets/1854331722?language=en-us",
+      "image": "https://s1.ticketm.net/dam/e/246/d2ebf95f-61f1-4ced-9ed7-f4874d6de246_RETINA_PORTRAIT_16_9.jpg",
+      "isFestival": false,
+      "onSaleDate": "2026-12-10T14:33:00Z",
+      "availability": null,
+      "firstSeen": "2026-12-14T21:48:02.118Z"
+    },
+    {
+      "priceMin": null,
+      "priceMax": null,
+      "currency": null,
       "lat": 53.345406,
       "lon": -6.266501,
       "id": "tm-1AvOZ_9GknH4mG5",
@@ -69318,7 +68989,8 @@
       "bands": [
         "tAKiDA",
         "Auditorium",
-        "Rockefeller Scene"
+        "Rockefeller Scene",
+        "Rock, punk og metal på Rockefeller, Sentrum Scene og John Dee"
       ],
       "date": "2027-04-01",
       "time": "19:00",
@@ -71104,8 +70776,8 @@
         "SUBHUMANS",
         "Cockney Rejects",
         "UK Subs",
-        "The Wildhearts",
         "The Rezillos",
+        "The Wildhearts",
         "Ruts DC",
         "Los Fastidios",
         "Goldblade",
@@ -72500,6 +72172,31 @@
       "priceMin": null,
       "priceMax": null,
       "currency": null,
+      "lat": 53.470669,
+      "lon": -2.23567,
+      "id": "tm-G5vHZ_bxjDwKV",
+      "title": "Overgrown",
+      "bands": [
+        "Overgrown"
+      ],
+      "date": "2027-04-07",
+      "time": "19:00",
+      "venue": "The Lodge, Manchester",
+      "city": "Manchester",
+      "country": "GB",
+      "genre": "Metal",
+      "subGenre": "Nu-Metal",
+      "url": "https://www.ticketmaster.co.uk/overgrown-manchester-07-04-2027/event/1F0065889CEF24F4",
+      "image": "https://s1.ticketm.net/dam/c/e7c/86478562-7218-4e8f-b9d4-8080fe168e7c_105581_RECOMENDATION_16_9.jpg",
+      "isFestival": false,
+      "onSaleDate": "2026-12-16T10:00:00Z",
+      "availability": null,
+      "firstSeen": "2026-12-14T21:48:02.118Z"
+    },
+    {
+      "priceMin": null,
+      "priceMax": null,
+      "currency": null,
       "lat": 45.452124,
       "lon": 9.252277,
       "id": "tm-ZG9rmIYnyZd6ea",
@@ -72697,6 +72394,34 @@
       "onSaleDate": "2026-11-11T17:00:00Z",
       "availability": null,
       "firstSeen": "2026-11-11T12:15:20.274Z"
+    },
+    {
+      "priceMin": null,
+      "priceMax": null,
+      "currency": null,
+      "lat": 55.866296,
+      "lon": -4.268862,
+      "id": "tm-LvZ18QlDQ_H0bkvL3nmyD",
+      "title": "Boundaries",
+      "bands": [
+        "Boundaries",
+        "The Callous Daoboys",
+        "Heavensgate",
+        "Crowquill"
+      ],
+      "date": "2027-04-08",
+      "time": "18:30",
+      "venue": "Glasgow Garage",
+      "city": "Glasgow",
+      "country": "GB",
+      "genre": "Rock",
+      "subGenre": "Alternative Rock",
+      "url": "https://www.universe.com/events/boundaries-tickets-DSBPVC?ref=ticketmaster",
+      "image": "https://s1.ticketm.net/dam/a/277/77dc571c-0725-4f36-b914-25689d1d3277_RETINA_PORTRAIT_16_9.jpg",
+      "isFestival": false,
+      "onSaleDate": "2026-10-01T22:10:47Z",
+      "availability": null,
+      "firstSeen": "2026-12-14T21:48:02.118Z"
     },
     {
       "priceMin": null,
@@ -72924,6 +72649,56 @@
       "onSaleDate": "2026-08-28T09:49:33Z",
       "availability": null,
       "firstSeen": "2026-10-23T09:39:13.051Z"
+    },
+    {
+      "priceMin": null,
+      "priceMax": null,
+      "currency": null,
+      "lat": 55.864584,
+      "lon": -4.299682,
+      "id": "tm-1AUZkpFGkdM4tBg",
+      "title": "Overgrown",
+      "bands": [
+        "Overgrown"
+      ],
+      "date": "2027-04-08",
+      "time": "19:00",
+      "venue": "The Poetry Club SWG3",
+      "city": "Glasgow",
+      "country": "GB",
+      "genre": "Metal",
+      "subGenre": "Nu-Metal",
+      "url": "https://www.ticketmaster.co.uk/overgrown-glasgow-08-04-2027/event/36006588F7569EB5",
+      "image": "https://s1.ticketm.net/dam/c/e7c/86478562-7218-4e8f-b9d4-8080fe168e7c_105581_RECOMENDATION_16_9.jpg",
+      "isFestival": false,
+      "onSaleDate": "2026-12-16T10:00:00Z",
+      "availability": null,
+      "firstSeen": "2026-12-14T21:48:02.118Z"
+    },
+    {
+      "priceMin": null,
+      "priceMax": null,
+      "currency": null,
+      "lat": 55.864584,
+      "lon": -4.299682,
+      "id": "tm-LvZ18QsOqlVSUdauy7amw",
+      "title": "Overgrown",
+      "bands": [
+        "Overgrown"
+      ],
+      "date": "2027-04-08",
+      "time": "19:00",
+      "venue": "The Poetry Club SWG3",
+      "city": "Glasgow",
+      "country": "GB",
+      "genre": "Metal",
+      "subGenre": "Nu-Metal",
+      "url": "https://www.universe.com/events/overgrown-tickets-21SCXN?ref=ticketmaster",
+      "image": "https://images.universe.com/3738e431-34d2-45d5-9885-07874fbaad7f/-/format/jpeg/-/scale_crop/1024x576/center/-/progressive/yes/-/inline/yes/",
+      "isFestival": false,
+      "onSaleDate": "2026-12-16T10:00:00Z",
+      "availability": null,
+      "firstSeen": "2026-12-14T21:48:02.118Z"
     },
     {
       "priceMin": null,
@@ -73704,6 +73479,31 @@
       "lat": 53.395164,
       "lon": -2.978708,
       "firstSeen": "2026-12-13T19:36:15.102Z"
+    },
+    {
+      "priceMin": null,
+      "priceMax": null,
+      "currency": null,
+      "lat": null,
+      "lon": null,
+      "id": "tm-LvZ18QsL-BJPfI-WybQFO",
+      "title": "Overgrown",
+      "bands": [
+        "Overgrown"
+      ],
+      "date": "2027-04-09",
+      "time": "19:00",
+      "venue": "Lubber Fiend",
+      "city": "Newcastle",
+      "country": "GB",
+      "genre": "Metal",
+      "subGenre": "Nu-Metal",
+      "url": "https://www.universe.com/events/overgrown-tickets-L874GD?ref=ticketmaster",
+      "image": "https://images.universe.com/78542e2c-90dc-4320-bc87-7b9ed0db1451/-/format/jpeg/-/scale_crop/1024x576/center/-/progressive/yes/-/inline/yes/",
+      "isFestival": false,
+      "onSaleDate": "2026-12-16T10:00:00Z",
+      "availability": null,
+      "firstSeen": "2026-12-14T21:48:02.118Z"
     },
     {
       "priceMin": null,
@@ -74914,7 +74714,10 @@
       "title": "BOUNDARIES",
       "bands": [
         "Boundaries",
-        "Born Again Concerts"
+        "Born Again Concerts",
+        "The Callous Daoboys",
+        "Heavensgate",
+        "Crowquill"
       ],
       "date": "2027-04-11",
       "time": "17:30",
@@ -76335,7 +76138,8 @@
       "bands": [
         "Zeke",
         "Auditorium",
-        "John Dee"
+        "John Dee",
+        "Rock, punk og metal på Rockefeller, Sentrum Scene og John Dee"
       ],
       "date": "2027-04-15",
       "time": "19:00",
@@ -78718,7 +78522,8 @@
       "bands": [
         "Mastodon",
         "Auditorium",
-        "Sentrum Scene"
+        "Sentrum Scene",
+        "Rock, punk og metal på Rockefeller, Sentrum Scene og John Dee"
       ],
       "date": "2027-04-19",
       "time": "19:00",
@@ -80823,6 +80628,31 @@
       "priceMin": null,
       "priceMax": null,
       "currency": null,
+      "lat": 53.34795,
+      "lon": -6.26199,
+      "id": "tm-1AbZkpaGkdmfqfz",
+      "title": "Liam St. John - Unearth Tour: Abroad",
+      "bands": [
+        "Liam St. John"
+      ],
+      "date": "2027-04-23",
+      "time": "19:00",
+      "venue": "Academy 2",
+      "city": "Dublin",
+      "country": "IE",
+      "genre": "Rock",
+      "subGenre": "Pop",
+      "url": "https://www.ticketmaster.ie/liam-st-john-unearth-tour-abroad-dublin-23-04-2027/event/18006589EE51D538",
+      "image": "https://s1.ticketm.net/dam/a/ea5/3e81e002-eac3-4530-a732-01794efceea5_RETINA_PORTRAIT_16_9.jpg",
+      "isFestival": false,
+      "onSaleDate": "2026-12-17T16:00:00Z",
+      "availability": null,
+      "firstSeen": "2026-12-14T21:48:02.118Z"
+    },
+    {
+      "priceMin": null,
+      "priceMax": null,
+      "currency": null,
       "lat": 53.345406,
       "lon": -6.266501,
       "id": "tm-1AvOZ_KGkw6M3c_",
@@ -81386,7 +81216,7 @@
       ],
       "date": "2027-04-24",
       "time": "20:00",
-      "venue": "Upstairs at Dolans",
+      "venue": "Dolans Warehouse",
       "city": "Limerick City",
       "country": "IE",
       "genre": "Rock",
@@ -81865,7 +81695,8 @@
         "Rockebandet Ændal",
         "Von Grief",
         "Auditorium",
-        "John Dee"
+        "John Dee",
+        "Rock, punk og metal på Rockefeller, Sentrum Scene og John Dee"
       ],
       "date": "2027-04-24",
       "time": "19:00",
@@ -82676,6 +82507,31 @@
       "onSaleDate": "2026-09-30T08:00:00Z",
       "availability": null,
       "firstSeen": "2026-09-25T09:53:49.098Z"
+    },
+    {
+      "id": "sk-43361413",
+      "title": "Fireheart - The Carlisle, Hastings - Sunday 25th April 2027",
+      "bands": [
+        "Fireheart - The Carlisle, Hastings - Sunday 25th April 2027"
+      ],
+      "date": "2027-04-25",
+      "time": "19:30",
+      "venue": "The Carlisle",
+      "city": "Hastings",
+      "country": "GB",
+      "genre": "Rock",
+      "subGenre": "Hard Rock",
+      "url": "https://www.skiddle.com/whats-on/Hastings/The-Carlisle/Fireheart---The-Carlisle-Hastings---Sunday-25th-April-2027/43361413/",
+      "image": "https://d31fr2pwly4c4s.cloudfront.net/e/2/8/2493214_2c0ba476_fireheart-the-carlisle-hastings-sunday-25th-april-2027.jpg",
+      "isFestival": false,
+      "onSaleDate": null,
+      "availability": null,
+      "priceMin": null,
+      "priceMax": null,
+      "currency": "GBP",
+      "lat": 50.854871,
+      "lon": 0.5816763,
+      "firstSeen": "2026-12-14T21:48:02.118Z"
     },
     {
       "priceMin": null,
@@ -84003,6 +83859,31 @@
       "priceMin": null,
       "priceMax": null,
       "currency": null,
+      "lat": 43.402231,
+      "lon": 10.859602,
+      "id": "tm-ZG9rmIYnyZ176A",
+      "title": "TESLA - One Exclusive Acoustic Show",
+      "bands": [
+        "Tesla"
+      ],
+      "date": "2027-04-28",
+      "time": "21:00",
+      "venue": "Piazza dei Priori",
+      "city": "Volterra",
+      "country": "IT",
+      "genre": "Rock",
+      "subGenre": "Pop",
+      "url": "https://www.ticketmaster.it/biglietti/tesla-one-exclusive-acoustic-show-volterra-28-04-2027/event/bylcqptkwz95",
+      "image": "https://s1.ticketm.net/dam/a/a05/4f34a6b2-bc07-46bd-a9ee-7438215e1a05_RETINA_PORTRAIT_16_9.jpg",
+      "isFestival": false,
+      "onSaleDate": "2026-12-14T15:00:00Z",
+      "availability": null,
+      "firstSeen": "2026-12-14T21:48:02.118Z"
+    },
+    {
+      "priceMin": null,
+      "priceMax": null,
+      "currency": null,
       "lat": 59.37254,
       "lon": 18.00041,
       "id": "tm-Z698xZq2Z16v_p7I1a",
@@ -85058,7 +84939,7 @@
       "genre": "Rock",
       "subGenre": "Punk",
       "url": "https://www.ticketmaster.nl/event/no-barrier-tickets/110392622?language=en-us",
-      "image": "https://s1.ticketm.net/dam/a/014/c88af9db-ade9-46a9-b403-86c0ec68f014_RETINA_PORTRAIT_16_9.jpg",
+      "image": "https://s1.ticketm.net/dam/a/f4d/ad31cd7f-7db5-45ef-8673-181c0fb1af4d_RETINA_PORTRAIT_16_9.jpg",
       "isFestival": false,
       "onSaleDate": "2026-11-12T11:00:00Z",
       "availability": null,
@@ -85205,7 +85086,7 @@
       "lat": 52.31778,
       "lon": 4.93636,
       "id": "tm-Z698xZbpZ16evy-abb",
-      "title": "Simple Minds | Venue Premium Packages",
+      "title": "Simple Minds | Venue Premium Experiences",
       "bands": [
         "Simple Minds",
         "Ziggo Dome Premium"
@@ -85217,7 +85098,7 @@
       "country": "NL",
       "genre": "Rock",
       "subGenre": "Pop",
-      "url": "https://www.ticketmaster.nl/event/simple-minds-%7C-venue-premium-packages-tickets/2079849618?language=en-us",
+      "url": "https://www.ticketmaster.nl/event/simple-minds-%7C-venue-premium-experiences-tickets/2079849618?language=en-us",
       "image": "https://s1.ticketm.net/dam/a/81c/78ad7c53-9dcb-4124-8fb1-d145f401381c_RETINA_PORTRAIT_16_9.jpg",
       "isFestival": false,
       "onSaleDate": "2026-09-11T08:30:00Z",
@@ -85972,7 +85853,7 @@
       "lat": 52.31778,
       "lon": 4.93636,
       "id": "tm-Z698xZbpZ16vb3bV1p",
-      "title": "Simple Minds | Venue Premium Packages",
+      "title": "Simple Minds | Venue Premium Experiences",
       "bands": [
         "Simple Minds",
         "Ziggo Dome Premium"
@@ -85984,7 +85865,7 @@
       "country": "NL",
       "genre": "Rock",
       "subGenre": "Pop",
-      "url": "https://www.ticketmaster.nl/event/simple-minds-%7C-venue-premium-packages-tickets/1612634296?language=en-us",
+      "url": "https://www.ticketmaster.nl/event/simple-minds-%7C-venue-premium-experiences-tickets/1612634296?language=en-us",
       "image": "https://s1.ticketm.net/dam/a/81c/78ad7c53-9dcb-4124-8fb1-d145f401381c_RETINA_PORTRAIT_16_9.jpg",
       "isFestival": false,
       "onSaleDate": "2026-09-11T08:30:00Z",
@@ -87241,6 +87122,32 @@
       "priceMin": null,
       "priceMax": null,
       "currency": null,
+      "lat": 52.31778,
+      "lon": 4.93636,
+      "id": "tm-Z698xZbpZ16v4x4p0V",
+      "title": "Chase Atlantic | Venue Premium Experiences",
+      "bands": [
+        "Chase Atlantic",
+        "Ziggo Dome Premium"
+      ],
+      "date": "2027-05-05",
+      "time": "20:01",
+      "venue": "Ziggo Dome Club",
+      "city": "Amsterdam",
+      "country": "NL",
+      "genre": "Rock",
+      "subGenre": "Pop",
+      "url": "https://www.ticketmaster.nl/event/chase-atlantic-%7C-venue-premium-experiences-tickets/1562556934?language=en-us",
+      "image": "https://s1.ticketm.net/dam/a/409/c0b343cb-2232-4724-b276-7d0af4b0e409_RETINA_PORTRAIT_16_9.jpg",
+      "isFestival": false,
+      "onSaleDate": "2026-12-04T09:00:00Z",
+      "availability": null,
+      "firstSeen": "2026-12-14T21:48:02.118Z"
+    },
+    {
+      "priceMin": null,
+      "priceMax": null,
+      "currency": null,
       "lat": 51.23024,
       "lon": 4.44176,
       "id": "tm-Z698xZG2Z1kPJjpxa",
@@ -88184,7 +88091,8 @@
         "Desertfest Oslo",
         "Auditorium",
         "Rockefeller Scene",
-        "John Dee"
+        "John Dee",
+        "Rock, punk og metal på Rockefeller, Sentrum Scene og John Dee"
       ],
       "date": "2027-05-07",
       "time": "15:30",
@@ -90195,7 +90103,8 @@
         "Mizmor",
         "This Gift is a Curse",
         "Auditorium",
-        "John Dee"
+        "John Dee",
+        "Rock, punk og metal på Rockefeller, Sentrum Scene og John Dee"
       ],
       "date": "2027-05-12",
       "time": "19:00",
@@ -90438,6 +90347,31 @@
       "onSaleDate": "2026-10-29T09:00:00Z",
       "availability": null,
       "firstSeen": "2026-10-23T09:39:13.051Z"
+    },
+    {
+      "priceMin": null,
+      "priceMax": null,
+      "currency": null,
+      "lat": 50.07794,
+      "lon": 19.9438,
+      "id": "tm-Z698xZQpZ1k_OjFAw",
+      "title": "Crippled Black Phoenix - Tired To The Bone Tour, support: Playgrounded",
+      "bands": [
+        "Crippled Black Phoenix"
+      ],
+      "date": "2027-05-13",
+      "time": "20:00",
+      "venue": "Hype Park",
+      "city": "Krakow",
+      "country": "PL",
+      "genre": "Rock",
+      "subGenre": "Progressive Rock",
+      "url": "https://www.ticketmaster.pl/event/crippled-black-phoenix-tired-to-the-bone-tour-support-playgrounded-tickets/660708172?language=en-us",
+      "image": "https://s1.ticketm.net/dam/a/54b/514cfefb-c20f-4764-9686-14b543a5a54b_RETINA_PORTRAIT_16_9.jpg",
+      "isFestival": false,
+      "onSaleDate": "2026-12-14T16:16:00Z",
+      "availability": null,
+      "firstSeen": "2026-12-14T21:48:02.118Z"
     },
     {
       "priceMin": null,
@@ -90928,6 +90862,31 @@
       "onSaleDate": "2026-10-29T09:00:00Z",
       "availability": null,
       "firstSeen": "2026-10-23T09:39:13.051Z"
+    },
+    {
+      "priceMin": null,
+      "priceMax": null,
+      "currency": null,
+      "lat": 51.13492,
+      "lon": 17.01937,
+      "id": "tm-Z698xZQpZ16v_O4E7M",
+      "title": "Crippled Black Phoenix - Tired To The Bone Tour, support: Playgrounded",
+      "bands": [
+        "Crippled Black Phoenix"
+      ],
+      "date": "2027-05-14",
+      "time": "20:00",
+      "venue": "CK Agora, Wrocław",
+      "city": "Wroclaw",
+      "country": "PL",
+      "genre": "Rock",
+      "subGenre": "Progressive Rock",
+      "url": "https://www.ticketmaster.pl/event/crippled-black-phoenix-tired-to-the-bone-tour-support-playgrounded-tickets/1660567137?language=en-us",
+      "image": "https://s1.ticketm.net/dam/a/54b/514cfefb-c20f-4764-9686-14b543a5a54b_RETINA_PORTRAIT_16_9.jpg",
+      "isFestival": false,
+      "onSaleDate": "2026-12-14T16:20:00Z",
+      "availability": null,
+      "firstSeen": "2026-12-14T21:48:02.118Z"
     },
     {
       "priceMin": null,
@@ -92443,6 +92402,31 @@
       "priceMin": null,
       "priceMax": null,
       "currency": null,
+      "lat": 52.5786863,
+      "lon": -2.1309853,
+      "id": "tm-LvZ18QslG6l52DmzjrIAo",
+      "title": "King’s X",
+      "bands": [
+        "King's X"
+      ],
+      "date": "2027-05-18",
+      "time": "19:00",
+      "venue": "KK's Steel Mill",
+      "city": "Wolverhampton",
+      "country": "GB",
+      "genre": "Metal",
+      "subGenre": "Heavy Metal",
+      "url": "https://www.universe.com/events/king-s-x-tickets-6LS7JC?ref=ticketmaster",
+      "image": "https://s1.ticketm.net/dam/a/bc6/f820c4cf-2aec-4ba3-b504-7947d4434bc6_RETINA_PORTRAIT_16_9.jpg",
+      "isFestival": false,
+      "onSaleDate": "2026-12-10T15:58:22Z",
+      "availability": null,
+      "firstSeen": "2026-12-14T21:48:02.118Z"
+    },
+    {
+      "priceMin": null,
+      "priceMax": null,
+      "currency": null,
       "lat": 52.21159,
       "lon": 21.01023,
       "id": "tm-Z698xZQpZ1kx47aOE",
@@ -92987,24 +92971,25 @@
       "currency": null,
       "lat": 51.55658,
       "lon": -0.05597,
-      "id": "tm-LvZ18Qsn_zgaPLdYoORtm",
+      "id": "tm-LvZ18QsTTOwXOAwUoBk0D",
       "title": "Gun Ghaol",
       "bands": [
+        "Gun Ghaol",
         "Gun Ghaol"
       ],
       "date": "2027-05-20",
-      "time": "19:00",
+      "time": "18:00",
       "venue": "Blondies",
       "city": "London",
       "country": "GB",
       "genre": "Metal",
       "subGenre": "Heavy Metal",
       "url": "https://www.universe.com/events/gun-ghaol-tickets-TYFKXG?ref=ticketmaster",
-      "image": "https://images.universe.com/cbf5cdc4-63cd-4753-abcc-fc3dbf2eafd9/-/format/jpeg/-/scale_crop/1024x576/center/-/progressive/yes/-/inline/yes/",
+      "image": "https://images.universe.com/7e0a1114-0df7-4de7-b576-f0c250b749ce/-/format/jpeg/-/scale_crop/1024x576/center/-/progressive/yes/-/inline/yes/",
       "isFestival": false,
       "onSaleDate": "2026-12-10T12:24:02Z",
       "availability": null,
-      "firstSeen": "2026-12-10T20:24:23.373Z"
+      "firstSeen": "2026-12-14T21:48:02.118Z"
     },
     {
       "priceMin": null,
@@ -93320,7 +93305,8 @@
       "bands": [
         "Hr. Smiths Venner",
         "Auditorium",
-        "John Dee"
+        "John Dee",
+        "Rock, punk og metal på Rockefeller, Sentrum Scene og John Dee"
       ],
       "date": "2027-05-21",
       "time": "19:00",
@@ -93537,6 +93523,34 @@
       "lat": 53.6446971,
       "lon": -1.7800805,
       "firstSeen": "2026-12-13T19:36:15.102Z"
+    },
+    {
+      "priceMin": null,
+      "priceMax": null,
+      "currency": null,
+      "lat": 55.85837,
+      "lon": -4.24854,
+      "id": "tm-1AdbZ_bGkD20Vcx",
+      "title": "Psycho-Frame & No Cure",
+      "bands": [
+        "Psycho-Frame",
+        "NO CURE",
+        "Gates to Hell",
+        "BOLTCUTTER"
+      ],
+      "date": "2027-05-21",
+      "time": "18:30",
+      "venue": "Slay Glasgow",
+      "city": "Glasgow",
+      "country": "GB",
+      "genre": "Metal",
+      "subGenre": "Nu-Metal",
+      "url": "https://www.ticketmaster.co.uk/psychoframe-no-cure-glasgow-21-05-2027/event/3600658ECF934B62",
+      "image": "https://s1.ticketm.net/dam/c/e7c/86478562-7218-4e8f-b9d4-8080fe168e7c_105581_RECOMENDATION_16_9.jpg",
+      "isFestival": false,
+      "onSaleDate": "2026-12-16T10:00:00Z",
+      "availability": null,
+      "firstSeen": "2026-12-14T21:48:02.118Z"
     },
     {
       "id": "sk-43226630",
@@ -94141,6 +94155,32 @@
       "priceMin": null,
       "priceMax": null,
       "currency": null,
+      "lat": 51.541642,
+      "lon": -0.10196,
+      "id": "tm-LvZ18QslNL2tmS8H_Jpva",
+      "title": "KING'S X",
+      "bands": [
+        "King's X",
+        "Born Again Concerts"
+      ],
+      "date": "2027-05-23",
+      "time": "19:00",
+      "venue": "Islington Assembly Hall",
+      "city": "London",
+      "country": "GB",
+      "genre": "Metal",
+      "subGenre": "Heavy Metal",
+      "url": "https://www.universe.com/events/kings-x-tickets-L3K1S7?ref=ticketmaster",
+      "image": "https://s1.ticketm.net/dam/a/bc6/f820c4cf-2aec-4ba3-b504-7947d4434bc6_RETINA_PORTRAIT_16_9.jpg",
+      "isFestival": false,
+      "onSaleDate": "2026-12-10T17:38:04Z",
+      "availability": null,
+      "firstSeen": "2026-12-14T21:48:02.118Z"
+    },
+    {
+      "priceMin": null,
+      "priceMax": null,
+      "currency": null,
       "lat": 53.336575,
       "lon": -6.265634,
       "id": "tm-1AvOZ_9GkB_H5Ds",
@@ -94187,6 +94227,34 @@
       "onSaleDate": "2026-12-11T10:00:00Z",
       "availability": null,
       "firstSeen": "2026-12-09T18:33:41.943Z"
+    },
+    {
+      "priceMin": null,
+      "priceMax": null,
+      "currency": null,
+      "lat": 51.557413,
+      "lon": -0.138717,
+      "id": "tm-LvZ18Qsl7ZPPuKvNuje1H",
+      "title": "No Cure & PSYCHO-FRAME",
+      "bands": [
+        "NO CURE",
+        "Psycho-Frame",
+        "Gates to Hell",
+        "BOLTCUTTER"
+      ],
+      "date": "2027-05-23",
+      "time": "19:00",
+      "venue": "The Dome",
+      "city": "London",
+      "country": "GB",
+      "genre": "Metal",
+      "subGenre": "Metal",
+      "url": "https://www.universe.com/events/no-cure-psycho-frame-tickets-D5RWGP?ref=ticketmaster",
+      "image": "https://s1.ticketm.net/dam/a/d14/9c0873c0-62ff-42ec-9315-4711b6e48d14_RETINA_PORTRAIT_16_9.jpg",
+      "isFestival": false,
+      "onSaleDate": "2026-12-16T10:00:00Z",
+      "availability": null,
+      "firstSeen": "2026-12-14T21:48:02.118Z"
     },
     {
       "priceMin": null,
@@ -94425,7 +94493,7 @@
       "lat": 52.31778,
       "lon": 4.93636,
       "id": "tm-Z698xZbpZ1kbzANAs",
-      "title": "Greta Van Fleet | Venue Premium Packages",
+      "title": "Greta Van Fleet | Venue Premium Experiences",
       "bands": [
         "Greta Van Fleet",
         "Ziggo Dome Premium"
@@ -94437,7 +94505,7 @@
       "country": "NL",
       "genre": "Rock",
       "subGenre": "Rock",
-      "url": "https://www.ticketmaster.nl/event/greta-van-fleet-%7C-venue-premium-packages-tickets/638163171?language=en-us",
+      "url": "https://www.ticketmaster.nl/event/greta-van-fleet-%7C-venue-premium-experiences-tickets/638163171?language=en-us",
       "image": "https://s1.ticketm.net/dam/a/d39/045f547d-bf0c-45fb-8b53-0723109d4d39_RETINA_PORTRAIT_16_9.jpg",
       "isFestival": false,
       "onSaleDate": "2026-10-09T08:00:00Z",
@@ -95134,6 +95202,31 @@
       "firstSeen": "2026-10-14T09:49:09.835Z"
     },
     {
+      "id": "sk-43363093",
+      "title": "No Cure",
+      "bands": [
+        "No Cure"
+      ],
+      "date": "2027-05-26",
+      "time": "19:00",
+      "venue": "EngineRooms",
+      "city": "Southampton",
+      "country": "GB",
+      "genre": "Metal",
+      "subGenre": null,
+      "url": "https://www.skiddle.com/whats-on/Southampton/EngineRooms/No-Cure/43363093/",
+      "image": "https://d31fr2pwly4c4s.cloudfront.net/1/e/e/2493963_5d09d448_no-cure.jpg",
+      "isFestival": false,
+      "onSaleDate": null,
+      "availability": null,
+      "priceMin": null,
+      "priceMax": null,
+      "currency": "GBP",
+      "lat": 50.901299,
+      "lon": -1.411675,
+      "firstSeen": "2026-12-14T21:48:02.118Z"
+    },
+    {
       "priceMin": null,
       "priceMax": null,
       "currency": null,
@@ -95506,6 +95599,34 @@
       "priceMin": null,
       "priceMax": null,
       "currency": null,
+      "lat": 52.488445,
+      "lon": -1.902404,
+      "id": "tm-LvZ18QsXpORZ6auvLCTgn",
+      "title": "Psycho-Frame & No Cure",
+      "bands": [
+        "Psycho-Frame",
+        "NO CURE",
+        "Gates to Hell",
+        "BOLTCUTTER"
+      ],
+      "date": "2027-05-27",
+      "time": "18:30",
+      "venue": "Asylum Bar and Venue",
+      "city": "Birmingham",
+      "country": "GB",
+      "genre": "Metal",
+      "subGenre": "Metal",
+      "url": "https://www.universe.com/events/psycho-frame-no-cure-tickets-3G5JPD?ref=ticketmaster",
+      "image": "https://images.universe.com/f34740c8-396e-4946-adec-c7359b0cfa24/-/format/jpeg/-/scale_crop/1024x576/center/-/progressive/yes/-/inline/yes/",
+      "isFestival": false,
+      "onSaleDate": "2026-12-16T10:00:00Z",
+      "availability": null,
+      "firstSeen": "2026-12-14T21:48:02.118Z"
+    },
+    {
+      "priceMin": null,
+      "priceMax": null,
+      "currency": null,
       "lat": 52.53839,
       "lon": 13.41299,
       "id": "tm-Z698xZC2Z1kovfyuv",
@@ -95717,7 +95838,8 @@
       "bands": [
         "Anti-Lam Front",
         "Auditorium",
-        "John Dee"
+        "John Dee",
+        "Rock, punk og metal på Rockefeller, Sentrum Scene og John Dee"
       ],
       "date": "2027-05-28",
       "time": "19:00",
@@ -96104,7 +96226,7 @@
       "lat": 52.31778,
       "lon": 4.93636,
       "id": "tm-Z698xZbpZ1kv-GUAU",
-      "title": "Rod Stewart | Venue Premium Packages",
+      "title": "Rod Stewart | Venue Premium Experiences",
       "bands": [
         "Rod Stewart",
         "Ziggo Dome Premium"
@@ -96116,7 +96238,7 @@
       "country": "NL",
       "genre": "Rock",
       "subGenre": "Pop",
-      "url": "https://www.ticketmaster.nl/event/rod-stewart-%7C-venue-premium-packages-tickets/61336176?language=en-us",
+      "url": "https://www.ticketmaster.nl/event/rod-stewart-%7C-venue-premium-experiences-tickets/61336176?language=en-us",
       "image": "https://s1.ticketm.net/dam/a/a5b/3cc0e0ab-d93d-4d47-bfa7-c4e704e81a5b_RETINA_PORTRAIT_16_9.jpg",
       "isFestival": false,
       "onSaleDate": "2026-10-02T08:00:00Z",
@@ -97188,7 +97310,7 @@
       "lat": 52.31778,
       "lon": 4.93636,
       "id": "tm-Z698xZbpZ16vA0Gvjt",
-      "title": "SOMBR | Venue Premium Packages",
+      "title": "SOMBR | Venue Premium Experiences",
       "bands": [
         "Sombr",
         "Ziggo Dome Premium"
@@ -97200,7 +97322,7 @@
       "country": "NL",
       "genre": "Alternative",
       "subGenre": "Indie Rock",
-      "url": "https://www.ticketmaster.nl/event/sombr-%7C-venue-premium-packages-tickets/1164301729?language=en-us",
+      "url": "https://www.ticketmaster.nl/event/sombr-%7C-venue-premium-experiences-tickets/1164301729?language=en-us",
       "image": "https://s1.ticketm.net/dam/a/385/df02aa0f-e870-4b9a-9729-9c5901fd2385_RETINA_PORTRAIT_16_9.jpg",
       "isFestival": false,
       "onSaleDate": "2026-09-04T08:00:00Z",
@@ -97420,7 +97542,7 @@
       "lat": 52.31778,
       "lon": 4.93636,
       "id": "tm-Z698xZbpZ16vq4-b00",
-      "title": "SOMBR | Venue Premium Packages",
+      "title": "SOMBR | Venue Premium Experiences",
       "bands": [
         "Sombr",
         "Ziggo Dome Premium"
@@ -97432,7 +97554,7 @@
       "country": "NL",
       "genre": "Alternative",
       "subGenre": "Indie Rock",
-      "url": "https://www.ticketmaster.nl/event/sombr-%7C-venue-premium-packages-tickets/1755858924?language=en-us",
+      "url": "https://www.ticketmaster.nl/event/sombr-%7C-venue-premium-experiences-tickets/1755858924?language=en-us",
       "image": "https://s1.ticketm.net/dam/a/385/df02aa0f-e870-4b9a-9729-9c5901fd2385_RETINA_PORTRAIT_16_9.jpg",
       "isFestival": false,
       "onSaleDate": "2026-09-04T08:00:00Z",
@@ -97566,6 +97688,31 @@
       "onSaleDate": "2026-11-20T10:00:00Z",
       "availability": null,
       "firstSeen": "2026-11-16T13:12:58.129Z"
+    },
+    {
+      "priceMin": null,
+      "priceMax": null,
+      "currency": null,
+      "lat": 53.336644,
+      "lon": -6.265641,
+      "id": "tm-1AvOZ_bGkmSRg91",
+      "title": "Wolf Parade",
+      "bands": [
+        "Wolf Parade"
+      ],
+      "date": "2027-06-02",
+      "time": "19:00",
+      "venue": "Opium",
+      "city": "Dublin",
+      "country": "IE",
+      "genre": "Rock",
+      "subGenre": "Alternative Rock",
+      "url": "https://www.ticketmaster.ie/wolf-parade-dublin-02-06-2027/event/1800658BB3BF55CA",
+      "image": "https://s1.ticketm.net/dam/a/000/9198790b-f1fa-4c23-991a-f535fe302000_RETINA_PORTRAIT_16_9.jpg",
+      "isFestival": false,
+      "onSaleDate": "2026-12-16T10:00:00Z",
+      "availability": null,
+      "firstSeen": "2026-12-14T21:48:02.118Z"
     },
     {
       "priceMin": null,
@@ -98692,7 +98839,7 @@
       "lat": 52.31778,
       "lon": 4.93636,
       "id": "tm-Z698xZbpZ1kF6b37-",
-      "title": "Nickelback | Venue Premium Packages",
+      "title": "Nickelback | Venue Premium Experiences",
       "bands": [
         "Nickelback",
         "Ziggo Dome Premium",
@@ -98705,7 +98852,7 @@
       "country": "NL",
       "genre": "Rock",
       "subGenre": "Alternative Rock",
-      "url": "https://www.ticketmaster.nl/event/nickelback-%7C-venue-premium-packages-tickets/207612121?language=en-us",
+      "url": "https://www.ticketmaster.nl/event/nickelback-%7C-venue-premium-experiences-tickets/207612121?language=en-us",
       "image": "https://s1.ticketm.net/dam/a/42d/9f11dd24-d1ea-493f-a286-f57136aaa42d_RETINA_PORTRAIT_16_9.jpg",
       "isFestival": false,
       "onSaleDate": "2026-10-16T08:00:00Z",
@@ -98852,7 +98999,7 @@
         "3OH!3"
       ],
       "date": "2027-06-08",
-      "time": "19:30",
+      "time": "19:00",
       "venue": "The Academy",
       "city": "Dublin",
       "country": "IE",
@@ -98914,6 +99061,58 @@
       "onSaleDate": "2026-12-04T09:00:00Z",
       "availability": null,
       "firstSeen": "2026-12-01T23:17:18.404Z"
+    },
+    {
+      "priceMin": null,
+      "priceMax": null,
+      "currency": null,
+      "lat": 52.31778,
+      "lon": 4.93636,
+      "id": "tm-Z698xZbpZ1kvoP-oE",
+      "title": "Fall Out Boy | Venue Premium Experiences",
+      "bands": [
+        "Fall Out Boy",
+        "Ziggo Dome Premium"
+      ],
+      "date": "2027-06-08",
+      "time": "20:01",
+      "venue": "Ziggo Dome Club",
+      "city": "Amsterdam",
+      "country": "NL",
+      "genre": "Rock",
+      "subGenre": "Alternative Rock",
+      "url": "https://www.ticketmaster.nl/event/fall-out-boy-%7C-venue-premium-experiences-tickets/51961467?language=en-us",
+      "image": "https://s1.ticketm.net/dam/a/76c/14756420-4dda-4aa2-b0da-812f2978276c_RETINA_PORTRAIT_16_9.jpg",
+      "isFestival": false,
+      "onSaleDate": "2026-11-12T11:00:00Z",
+      "availability": null,
+      "firstSeen": "2026-12-14T21:48:02.118Z"
+    },
+    {
+      "priceMin": null,
+      "priceMax": null,
+      "currency": null,
+      "lat": 52.31395,
+      "lon": 4.93837,
+      "id": "tm-Z698xZbpZ16vG4uN8Z",
+      "title": "Fall Out Boy | Vinyl Room Upgrade (TICKET NOT INCLUDED)",
+      "bands": [
+        "Fall Out Boy",
+        "Ziggo Dome Premium"
+      ],
+      "date": "2027-06-08",
+      "time": "20:01",
+      "venue": "Vinyl Room - Ziggo Dome",
+      "city": "Amsterdam",
+      "country": "NL",
+      "genre": "Rock",
+      "subGenre": "Alternative Rock",
+      "url": "https://www.ticketmaster.nl/event/fall-out-boy-%7C-vinyl-room-upgrade-ticket-not-included--tickets/1315363400?language=en-us",
+      "image": "https://s1.ticketm.net/dam/a/76c/14756420-4dda-4aa2-b0da-812f2978276c_RETINA_PORTRAIT_16_9.jpg",
+      "isFestival": false,
+      "onSaleDate": "2026-11-12T11:00:00Z",
+      "availability": null,
+      "firstSeen": "2026-12-14T21:48:02.118Z"
     },
     {
       "priceMin": null,
@@ -99953,8 +100152,8 @@
       "title": "Download Festival",
       "bands": [
         "Evanescence",
-        "blink-182",
         "5 Seconds of Summer",
+        "blink-182",
         "The Prodigy",
         "Faith No More",
         "Pierce The Veil",
@@ -100912,6 +101111,35 @@
       "priceMin": null,
       "priceMax": null,
       "currency": null,
+      "lat": 59.91584,
+      "lon": 10.75025,
+      "id": "tm-Z698xZb_Z1k8AqN1a",
+      "title": "Metal Church + Armored Saint",
+      "bands": [
+        "Metal Church",
+        "Armored Saint",
+        "Auditorium",
+        "John Dee",
+        "Rock, punk og metal på Rockefeller, Sentrum Scene og John Dee"
+      ],
+      "date": "2027-06-11",
+      "time": "18:00",
+      "venue": "John Dee",
+      "city": "Oslo",
+      "country": "NO",
+      "genre": "Rock",
+      "subGenre": "Hard Rock",
+      "url": "https://www.ticketmaster.no/event/metal-church--armored-saint-tickets/405763289?language=en-us",
+      "image": "https://s1.ticketm.net/dam/e/75d/a8542334-fe37-4f03-9eb6-629ce497a75d_RETINA_PORTRAIT_16_9.jpg",
+      "isFestival": false,
+      "onSaleDate": "2026-12-11T09:00:00Z",
+      "availability": null,
+      "firstSeen": "2026-12-14T21:48:02.118Z"
+    },
+    {
+      "priceMin": null,
+      "priceMax": null,
+      "currency": null,
       "lat": 55.89919,
       "lon": -3.63886,
       "id": "tm-LvZ18QsOFpuSIPzs8AFBF",
@@ -101818,6 +102046,31 @@
       "onSaleDate": "2026-09-08T08:00:00Z",
       "availability": null,
       "firstSeen": "2026-09-02T09:09:45.793Z"
+    },
+    {
+      "priceMin": null,
+      "priceMax": null,
+      "currency": null,
+      "lat": 50.22939,
+      "lon": 8.26658,
+      "id": "tm-Z698xZC2Z16v-dbOaf",
+      "title": "Iggy Pop - Live 2027",
+      "bands": [
+        "Iggy Pop"
+      ],
+      "date": "2027-06-14",
+      "time": "19:00",
+      "venue": "Hessentagsarena (Sportanlage)",
+      "city": "Idstein",
+      "country": "DE",
+      "genre": "Rock",
+      "subGenre": "Pop",
+      "url": "https://www.ticketmaster.de/event/iggy-pop-live-2027-tickets/1843620254?language=en-us",
+      "image": "https://s1.ticketm.net/dam/a/098/0010dffe-daa9-478e-b171-e021140f6098_RETINA_PORTRAIT_16_9.jpg",
+      "isFestival": false,
+      "onSaleDate": "2026-12-18T09:00:00Z",
+      "availability": null,
+      "firstSeen": "2026-12-14T21:48:02.118Z"
     },
     {
       "priceMin": null,
@@ -103284,6 +103537,32 @@
       "priceMin": null,
       "priceMax": null,
       "currency": null,
+      "lat": 52.31778,
+      "lon": 4.93636,
+      "id": "tm-Z698xZbpZ1kupvb_-",
+      "title": "The Smashing Pumpkins | Venue Premium Experiences",
+      "bands": [
+        "The Smashing Pumpkins",
+        "Ziggo Dome Premium"
+      ],
+      "date": "2027-06-18",
+      "time": "20:01",
+      "venue": "Ziggo Dome Club",
+      "city": "Amsterdam",
+      "country": "NL",
+      "genre": "Rock",
+      "subGenre": "Alternative Rock",
+      "url": "https://www.ticketmaster.nl/event/the-smashing-pumpkins-%7C-venue-premium-experiences-tickets/356058661?language=en-us",
+      "image": "https://s1.ticketm.net/dam/a/85c/1d6b7cd4-f36a-478d-9f97-6f1d030e785c_RETINA_PORTRAIT_16_9.jpg",
+      "isFestival": false,
+      "onSaleDate": "2026-12-04T09:00:00Z",
+      "availability": null,
+      "firstSeen": "2026-12-14T21:48:02.118Z"
+    },
+    {
+      "priceMin": null,
+      "priceMax": null,
+      "currency": null,
       "lat": 62.46912,
       "lon": 6.13828,
       "id": "tm-Z698xZb_Z16vb_Z0ZF",
@@ -103600,7 +103879,7 @@
       "lat": 52.31778,
       "lon": 4.93636,
       "id": "tm-Z698xZbpZ1kaKvFoY",
-      "title": "Simply Red | Venue Premium Packages",
+      "title": "Simply Red | Venue Premium Experiences",
       "bands": [
         "Simply Red",
         "Ziggo Dome Premium"
@@ -103612,7 +103891,7 @@
       "country": "NL",
       "genre": "Rock",
       "subGenre": "Pop",
-      "url": "https://www.ticketmaster.nl/event/simply-red-%7C-venue-premium-packages-tickets/253048470?language=en-us",
+      "url": "https://www.ticketmaster.nl/event/simply-red-%7C-venue-premium-experiences-tickets/253048470?language=en-us",
       "image": "https://s1.ticketm.net/dam/a/4fa/d8085540-9177-42fe-bf52-09f80e7384fa_RETINA_PORTRAIT_16_9.jpg",
       "isFestival": false,
       "onSaleDate": "2026-09-25T08:00:00Z",
@@ -104129,7 +104408,7 @@
       "lat": 52.31778,
       "lon": 4.93636,
       "id": "tm-Z698xZbpZ1k-v_foa",
-      "title": "Simply Red | Venue Premium Packages",
+      "title": "Simply Red | Venue Premium Experiences",
       "bands": [
         "Simply Red",
         "Ziggo Dome Premium"
@@ -104141,7 +104420,7 @@
       "country": "NL",
       "genre": "Rock",
       "subGenre": "Pop",
-      "url": "https://www.ticketmaster.nl/event/simply-red-%7C-venue-premium-packages-tickets/841654449?language=en-us",
+      "url": "https://www.ticketmaster.nl/event/simply-red-%7C-venue-premium-experiences-tickets/841654449?language=en-us",
       "image": "https://s1.ticketm.net/dam/a/4fa/d8085540-9177-42fe-bf52-09f80e7384fa_RETINA_PORTRAIT_16_9.jpg",
       "isFestival": false,
       "onSaleDate": "2026-09-25T08:00:00Z",
@@ -104197,6 +104476,31 @@
       "onSaleDate": "2026-07-10T10:00:00Z",
       "availability": null,
       "firstSeen": "2026-07-08T21:35:06.551Z"
+    },
+    {
+      "priceMin": null,
+      "priceMax": null,
+      "currency": null,
+      "lat": 50.10341,
+      "lon": 14.49352,
+      "id": "tm-Z698xZu0Z16vF4jPo9",
+      "title": "Gabriel Iglesias - The 1976 Tour",
+      "bands": [
+        "Gabriel Iglesias"
+      ],
+      "date": "2027-06-21",
+      "time": "20:00",
+      "venue": "O2 universum",
+      "city": "Praha 9",
+      "country": "CZ",
+      "genre": "Rock",
+      "subGenre": "Pop",
+      "url": "https://www.ticketmaster.cz/event/gabriel-iglesias-the-1976-tour-tickets/1215725457?language=en-us",
+      "image": "https://s1.ticketm.net/dam/a/f02/33a32096-d2fb-45cf-9d95-b71260f94f02_RETINA_PORTRAIT_16_9.jpg",
+      "isFestival": false,
+      "onSaleDate": "2026-12-17T09:00:00Z",
+      "availability": null,
+      "firstSeen": "2026-12-14T21:48:02.118Z"
     },
     {
       "priceMin": null,
@@ -104399,6 +104703,32 @@
       "onSaleDate": "2026-11-27T09:00:00Z",
       "availability": null,
       "firstSeen": "2026-11-23T15:29:17.150Z"
+    },
+    {
+      "priceMin": null,
+      "priceMax": null,
+      "currency": null,
+      "lat": 51.534469,
+      "lon": -0.106613,
+      "id": "tm-LvZ18QsLx0aIYbas0IsOz",
+      "title": "RICHIE KOTZEN",
+      "bands": [
+        "Richie Kotzen",
+        "Born Again Concerts"
+      ],
+      "date": "2027-06-22",
+      "time": "19:00",
+      "venue": "O2 Academy Islington",
+      "city": "London",
+      "country": "GB",
+      "genre": "Rock",
+      "subGenre": "Pop",
+      "url": "https://www.universe.com/events/richie-kotzen-tickets-VJ1F8N?ref=ticketmaster",
+      "image": "https://s1.ticketm.net/dam/a/4bf/70b0a10a-0597-456f-822d-9ab124de34bf_1335951_RETINA_PORTRAIT_16_9.jpg",
+      "isFestival": false,
+      "onSaleDate": "2026-12-15T17:00:00Z",
+      "availability": null,
+      "firstSeen": "2026-12-14T21:48:02.118Z"
     },
     {
       "priceMin": null,
@@ -105332,6 +105662,31 @@
       "priceMin": null,
       "priceMax": null,
       "currency": null,
+      "lat": 48.20721,
+      "lon": 16.42099,
+      "id": "tm-Z698xZ5rZ16v0MqO1o",
+      "title": "Backstreet Boys: Into The Millennium - Homecoming",
+      "bands": [
+        "Backstreet Boys"
+      ],
+      "date": "2027-06-26",
+      "time": "20:00",
+      "venue": "Ernst-Happel-Stadion",
+      "city": "Vienna",
+      "country": "AT",
+      "genre": "Rock",
+      "subGenre": "Pop",
+      "url": "https://www.ticketmaster.at/event/backstreet-boys-into-the-millennium-homecoming-tickets/1937760291?language=en-us",
+      "image": "https://s1.ticketm.net/dam/a/bf9/85fd6cc0-f12a-49d8-92d9-2c6e6b26fbf9_RETINA_PORTRAIT_16_9.jpg",
+      "isFestival": false,
+      "onSaleDate": "2026-12-16T09:00:00Z",
+      "availability": null,
+      "firstSeen": "2026-12-14T21:48:02.118Z"
+    },
+    {
+      "priceMin": null,
+      "priceMax": null,
+      "currency": null,
       "lat": 43.782846,
       "lon": 11.225626,
       "id": "tm-ZG9rmIYnyZavFd",
@@ -105353,6 +105708,31 @@
       "onSaleDate": "2026-11-20T09:00:00Z",
       "availability": null,
       "firstSeen": "2026-11-16T13:12:58.129Z"
+    },
+    {
+      "priceMin": null,
+      "priceMax": null,
+      "currency": null,
+      "lat": 52.32071,
+      "lon": 6.75896,
+      "id": "tm-Z698xZbpZ16v_JOJ_g",
+      "title": "Floor Jansen",
+      "bands": [
+        "Floor Jansen"
+      ],
+      "date": "2027-06-26",
+      "time": "20:30",
+      "venue": "Openluchttheater Hertme",
+      "city": "Hertme",
+      "country": "NL",
+      "genre": "Rock",
+      "subGenre": "Pop",
+      "url": "https://www.ticketmaster.nl/event/floor-jansen-tickets/1666826675?language=en-us",
+      "image": "https://s1.ticketm.net/dam/a/920/52dbdc7a-6490-4eb1-ab4c-2f374d7e0920_RETINA_PORTRAIT_16_9.jpg",
+      "isFestival": false,
+      "onSaleDate": "2026-12-18T09:00:00Z",
+      "availability": null,
+      "firstSeen": "2026-12-14T21:48:02.118Z"
     },
     {
       "priceMin": null,
@@ -105922,7 +106302,7 @@
       "lat": 52.31778,
       "lon": 4.93636,
       "id": "tm-Z698xZbpZ16vxdZbFt",
-      "title": "Jack Johnson | Venue Premium Packages",
+      "title": "Jack Johnson | Venue Premium Experiences",
       "bands": [
         "Jack Johnson",
         "Ziggo Dome Premium"
@@ -105934,7 +106314,7 @@
       "country": "NL",
       "genre": "Rock",
       "subGenre": "Pop",
-      "url": "https://www.ticketmaster.nl/event/jack-johnson-%7C-venue-premium-packages-tickets/1883018229?language=en-us",
+      "url": "https://www.ticketmaster.nl/event/jack-johnson-%7C-venue-premium-experiences-tickets/1883018229?language=en-us",
       "image": "https://s1.ticketm.net/dam/a/116/989ce935-4d82-4393-bfb2-a323e8205116_RETINA_PORTRAIT_16_9.jpg",
       "isFestival": false,
       "onSaleDate": "2026-10-23T09:00:00Z",
@@ -106746,7 +107126,8 @@
       "bands": [
         "Neurosis",
         "Auditorium",
-        "Rockefeller Scene"
+        "Rockefeller Scene",
+        "Rock, punk og metal på Rockefeller, Sentrum Scene og John Dee"
       ],
       "date": "2027-07-01",
       "time": "19:00",
@@ -108268,6 +108649,32 @@
       "priceMin": null,
       "priceMax": null,
       "currency": null,
+      "lat": 52.31778,
+      "lon": 4.93636,
+      "id": "tm-Z698xZbpZ16vvvF_Ff",
+      "title": "Jamiroquai | Venue Premium Experiences",
+      "bands": [
+        "Jamiroquai",
+        "Ziggo Dome Premium"
+      ],
+      "date": "2027-07-05",
+      "time": "20:01",
+      "venue": "Ziggo Dome Club",
+      "city": "Amsterdam",
+      "country": "NL",
+      "genre": "Rock",
+      "subGenre": "Pop",
+      "url": "https://www.ticketmaster.nl/event/jamiroquai-%7C-venue-premium-experiences-tickets/1041219214?language=en-us",
+      "image": "https://s1.ticketm.net/dam/a/d5f/3913fd1a-2223-457b-b6c6-c92b07dedd5f_RETINA_PORTRAIT_16_9.jpg",
+      "isFestival": false,
+      "onSaleDate": "2026-11-13T09:00:00Z",
+      "availability": null,
+      "firstSeen": "2026-12-14T21:48:02.118Z"
+    },
+    {
+      "priceMin": null,
+      "priceMax": null,
+      "currency": null,
       "lat": 50.84906,
       "lon": 4.36565,
       "id": "tm-Z698xZG2Z1kp31Zvo",
@@ -108388,6 +108795,32 @@
       "onSaleDate": "2026-11-13T09:00:00Z",
       "availability": null,
       "firstSeen": "2026-11-06T12:33:45.171Z"
+    },
+    {
+      "priceMin": null,
+      "priceMax": null,
+      "currency": null,
+      "lat": 52.31778,
+      "lon": 4.93636,
+      "id": "tm-Z698xZbpZ1kAbva-P",
+      "title": "Jamiroquai | Venue Premium Experiences",
+      "bands": [
+        "Jamiroquai",
+        "Ziggo Dome Premium"
+      ],
+      "date": "2027-07-06",
+      "time": "20:01",
+      "venue": "Ziggo Dome Club",
+      "city": "Amsterdam",
+      "country": "NL",
+      "genre": "Rock",
+      "subGenre": "Pop",
+      "url": "https://www.ticketmaster.nl/event/jamiroquai-%7C-venue-premium-experiences-tickets/158049865?language=en-us",
+      "image": "https://s1.ticketm.net/dam/a/d5f/3913fd1a-2223-457b-b6c6-c92b07dedd5f_RETINA_PORTRAIT_16_9.jpg",
+      "isFestival": false,
+      "onSaleDate": "2026-11-13T09:00:00Z",
+      "availability": null,
+      "firstSeen": "2026-12-14T21:48:02.118Z"
     },
     {
       "priceMin": null,
@@ -109751,6 +110184,32 @@
       "priceMin": null,
       "priceMax": null,
       "currency": null,
+      "lat": 45.524993,
+      "lon": 9.074629,
+      "id": "tm-ZG9rmIYnyZae7A",
+      "title": "LIMP BIZKIT",
+      "bands": [
+        "Limp Bizkit",
+        "From Milano Live"
+      ],
+      "date": "2027-07-13",
+      "time": "21:00",
+      "venue": "Fiera Milano Live",
+      "city": "Rho",
+      "country": "IT",
+      "genre": "Metal",
+      "subGenre": "Rap-Metal",
+      "url": "https://www.ticketmaster.it/biglietti/limp-bizkit-rho-13-07-2027/event/017oe38nz48z",
+      "image": "https://s1.ticketm.net/dam/a/f78/883a38b3-d6fb-4e5c-bda6-608ade8fcf78_RETINA_PORTRAIT_16_9.jpg",
+      "isFestival": false,
+      "onSaleDate": "2026-11-22T09:00:00Z",
+      "availability": null,
+      "firstSeen": "2026-12-14T21:48:02.118Z"
+    },
+    {
+      "priceMin": null,
+      "priceMax": null,
+      "currency": null,
       "lat": 55.62575,
       "lon": 12.5737,
       "id": "tm-Z698xZC4Z16v-8kFPM",
@@ -109971,7 +110430,7 @@
       "genre": "Rock",
       "subGenre": "Pop",
       "url": "https://www.ticketmaster.ie/florence-road-galway-15-07-2027/event/18006587EB026D69",
-      "image": "https://s1.ticketm.net/dam/a/df0/f5e712cb-3a2e-4cab-a3e5-ad8281e69df0_RETINA_PORTRAIT_16_9.jpg",
+      "image": "https://s1.ticketm.net/dam/a/38d/00fcb36f-ca87-4d20-95ee-850a4edda38d_RETINA_PORTRAIT_16_9.jpg",
       "isFestival": false,
       "onSaleDate": "2026-12-11T10:00:00Z",
       "availability": null,
@@ -110103,6 +110562,31 @@
       "lat": 51.4556142,
       "lon": -0.9819293,
       "firstSeen": "2026-12-13T19:36:15.102Z"
+    },
+    {
+      "priceMin": null,
+      "priceMax": null,
+      "currency": null,
+      "lat": 52.66976,
+      "lon": -8.62559,
+      "id": "tm-1AvOZ_bGkBq5jey",
+      "title": "Florence Road",
+      "bands": [
+        "Florence Road"
+      ],
+      "date": "2027-07-16",
+      "time": "19:00",
+      "venue": "King John's Castle",
+      "city": "Limerick",
+      "country": "IE",
+      "genre": "Rock",
+      "subGenre": "Pop",
+      "url": "https://www.ticketmaster.ie/florence-road-limerick-16-07-2027/event/1800658E9D2DC0B9",
+      "image": "https://s1.ticketm.net/dam/a/38d/00fcb36f-ca87-4d20-95ee-850a4edda38d_RETINA_PORTRAIT_16_9.jpg",
+      "isFestival": false,
+      "onSaleDate": "2026-12-18T10:00:00Z",
+      "availability": null,
+      "firstSeen": "2026-12-14T21:48:02.118Z"
     },
     {
       "priceMin": null,
@@ -111073,7 +111557,22 @@
       "id": "sk-42613540",
       "title": "Northants Rocks",
       "bands": [
-        "Northants Rocks"
+        "Bodyband.uk",
+        "Inlak&#39;esh",
+        "INME",
+        "Seething Akira",
+        "Sworn Amongst",
+        "Dead Reynolds",
+        "Bleed Again",
+        "Myopia",
+        "Arms To Oblivion",
+        "Buried in Bermuda",
+        "The Injester",
+        "Sentient",
+        "GRUNK",
+        "Atarka",
+        "WNSDY AT 7",
+        "Fracxura"
       ],
       "date": "2027-07-22",
       "time": "11:00",
@@ -111504,6 +112003,33 @@
       "onSaleDate": "2026-12-11T10:00:00Z",
       "availability": null,
       "firstSeen": "2026-12-09T18:33:41.943Z"
+    },
+    {
+      "priceMin": null,
+      "priceMax": null,
+      "currency": null,
+      "lat": 52.23958,
+      "lon": 21.04598,
+      "id": "tm-Z698xZQpZ16v3_uyJ7",
+      "title": "Bruno Mars - The Romantic Tour",
+      "bands": [
+        "Bruno Mars",
+        "DJ Pee .Wee",
+        "Janelle Monáe"
+      ],
+      "date": "2027-07-24",
+      "time": "17:00",
+      "venue": "ORLEN Narodowy",
+      "city": "Warsaw",
+      "country": "PL",
+      "genre": "Rock",
+      "subGenre": "Pop",
+      "url": "https://www.ticketmaster.pl/event/bruno-mars-the-romantic-tour-tickets/1499379984?language=en-us",
+      "image": "https://s1.ticketm.net/dam/a/386/bdd143e5-4726-49af-9523-7927682c9386_RETINA_PORTRAIT_16_9.jpg",
+      "isFestival": false,
+      "onSaleDate": "2026-12-15T08:00:00Z",
+      "availability": null,
+      "firstSeen": "2026-12-14T21:48:02.118Z"
     },
     {
       "priceMin": null,
@@ -113288,7 +113814,7 @@
       "id": "tm-Z698xZC4Z16v0aPSF0",
       "title": "A Tribute to Dire Straits + THE SHOW – A Tribute to ABBA",
       "bands": [
-        "Den Fynske Landsby",
+        "Landsbyen",
         "A Tribute To Dire Straits",
         "The Show: a Tribute To Abba"
       ],
@@ -113493,7 +114019,7 @@
       "id": "tm-Z698xZC4Z1kAJoF_A",
       "title": "Trine Dyrholm & Folkeklubben",
       "bands": [
-        "Den Fynske Landsby",
+        "Landsbyen",
         "Trine Dyrholm",
         "Folkeklubben"
       ],
@@ -113721,8 +114247,8 @@
         "MESSA",
         "MØL",
         "Conjurer",
-        "The Wildhearts",
         "Slift",
+        "The Wildhearts",
         "Holy Fawn",
         "Smote",
         "Worn Out",
@@ -113971,7 +114497,7 @@
       "id": "tm-Z698xZC4Z1kPv-vPZ",
       "title": "Poul Krebs & TV-2",
       "bands": [
-        "Den Fynske Landsby",
+        "Landsbyen",
         "Poul Krebs",
         "TV-2"
       ],
@@ -114280,6 +114806,31 @@
       "onSaleDate": "2026-12-04T09:00:00Z",
       "availability": null,
       "firstSeen": "2026-11-30T16:21:10.242Z"
+    },
+    {
+      "priceMin": null,
+      "priceMax": null,
+      "currency": null,
+      "lat": 52.04433512,
+      "lon": -9.50202853,
+      "id": "tm-1AvOZ_bGkyBq3h6",
+      "title": "The Waterboys",
+      "bands": [
+        "The Waterboys"
+      ],
+      "date": "2027-08-22",
+      "time": "19:30",
+      "venue": "Gleneagle Arena",
+      "city": "Co. Kerry",
+      "country": "IE",
+      "genre": "Rock",
+      "subGenre": "Alternative Rock",
+      "url": "https://www.ticketmaster.ie/the-waterboys-co-kerry-22-08-2027/event/1800658E7A7526C7",
+      "image": "https://s1.ticketm.net/dam/a/cec/1b16ccca-4c35-4f9b-992a-018e43193cec_RETINA_PORTRAIT_16_9.jpg",
+      "isFestival": false,
+      "onSaleDate": "2026-12-16T10:00:00Z",
+      "availability": null,
+      "firstSeen": "2026-12-14T21:48:02.118Z"
     },
     {
       "priceMin": null,
@@ -114632,7 +115183,7 @@
       "id": "tm-Z698xZC4Z16vAgfvQ_",
       "title": "Birthe Kjær & Dodo And the Dodos",
       "bands": [
-        "Den Fynske Landsby",
+        "Landsbyen",
         "Birthe Kjær",
         "Dodo & the Dodos"
       ],
@@ -114968,7 +115519,7 @@
       "id": "tm-Z698xZC4Z16eZsvafe",
       "title": "MADSEN & Lars Lilholt Band",
       "bands": [
-        "Den Fynske Landsby",
+        "Landsbyen",
         "MADSEN (DK)",
         "Lars Lilholt Band"
       ],
@@ -115037,6 +115588,56 @@
       "onSaleDate": "2026-12-11T10:00:00Z",
       "availability": null,
       "firstSeen": "2026-12-05T13:54:10.156Z"
+    },
+    {
+      "priceMin": null,
+      "priceMax": null,
+      "currency": null,
+      "lat": 50.07794,
+      "lon": 19.9438,
+      "id": "tm-Z698xZQpZ1kP70_o3",
+      "title": "Big Big Train - The Underfall Yard & Other Tales",
+      "bands": [
+        "Big Big Train"
+      ],
+      "date": "2027-09-04",
+      "time": "20:00",
+      "venue": "Hype Park",
+      "city": "Krakow",
+      "country": "PL",
+      "genre": "Rock",
+      "subGenre": "Progressive Rock",
+      "url": "https://www.ticketmaster.pl/event/big-big-train-the-underfall-yard--other-tales-tickets/944919452?language=en-us",
+      "image": "https://s1.ticketm.net/dam/a/98b/5d3ad147-c4d7-4933-8abe-bbdbc42da98b_RETINA_PORTRAIT_16_9.jpg",
+      "isFestival": false,
+      "onSaleDate": "2026-12-14T11:31:00Z",
+      "availability": null,
+      "firstSeen": "2026-12-14T21:48:02.118Z"
+    },
+    {
+      "priceMin": null,
+      "priceMax": null,
+      "currency": null,
+      "lat": 38.07912,
+      "lon": -0.74335,
+      "id": "tm-LvZ18QsRwAI0wC97AH9um",
+      "title": "Bon Giovi - Worlds Premier Tribute To Bon Jovi",
+      "bands": [
+        "Bon Giovi"
+      ],
+      "date": "2027-09-04",
+      "time": "18:00",
+      "venue": "Benijófar Market",
+      "city": "Alicante",
+      "country": "ES",
+      "genre": "Rock",
+      "subGenre": "Rock",
+      "url": "https://www.universe.com/events/bon-giovi-worlds-premier-tribute-to-bon-jovi-tickets-PSYDFX?ref=ticketmaster",
+      "image": "https://images.universe.com/c9d73082-ad2a-4fac-b757-73af57448a35/-/format/jpeg/-/scale_crop/1024x576/center/-/progressive/yes/-/inline/yes/",
+      "isFestival": false,
+      "onSaleDate": "2026-12-11T13:00:00Z",
+      "availability": null,
+      "firstSeen": "2026-12-14T21:48:02.118Z"
     },
     {
       "priceMin": null,
@@ -115176,7 +115777,7 @@
       "id": "tm-Z698xZC4Z1kbYAtub",
       "title": "Queen Machine & Bryan Adams Tribute",
       "bands": [
-        "Den Fynske Landsby",
+        "Landsbyen",
         "Queen Machine",
         "Bryan Adams Tribute"
       ],
@@ -115218,6 +115819,31 @@
       "onSaleDate": "2026-11-24T09:00:00Z",
       "availability": null,
       "firstSeen": "2026-11-24T15:23:33.332Z"
+    },
+    {
+      "priceMin": null,
+      "priceMax": null,
+      "currency": null,
+      "lat": 52.23134,
+      "lon": 21.09534,
+      "id": "tm-Z698xZQpZ1kb0ap_E",
+      "title": "Big Big Train - The Underfall Yard & Other Tales",
+      "bands": [
+        "Big Big Train"
+      ],
+      "date": "2027-09-05",
+      "time": "20:00",
+      "venue": "Terminal Kultury Gocław",
+      "city": "Warsaw",
+      "country": "PL",
+      "genre": "Rock",
+      "subGenre": "Progressive Rock",
+      "url": "https://www.ticketmaster.pl/event/big-big-train-the-underfall-yard--other-tales-tickets/624256667?language=en-us",
+      "image": "https://s1.ticketm.net/dam/a/98b/5d3ad147-c4d7-4933-8abe-bbdbc42da98b_RETINA_PORTRAIT_16_9.jpg",
+      "isFestival": false,
+      "onSaleDate": "2026-12-14T11:47:00Z",
+      "availability": null,
+      "firstSeen": "2026-12-14T21:48:02.118Z"
     },
     {
       "id": "sk-42718212",
@@ -115733,7 +116359,7 @@
       "id": "tm-Z698xZC4Z1ko-udqY",
       "title": "Søren Huss & Claus Hempler",
       "bands": [
-        "Den Fynske Landsby",
+        "Landsbyen",
         "Søren Huss",
         "Claus Hempler"
       ],
@@ -115835,7 +116461,7 @@
       "id": "tm-Z698xZC4Z1kqKjPaI",
       "title": "Andreas Odbjerg & Hjalmer",
       "bands": [
-        "Den Fynske Landsby",
+        "Landsbyen",
         "Andreas Odbjerg",
         "Hjalmer"
       ],
@@ -116777,7 +117403,8 @@
       "bands": [
         "Cover Me",
         "Auditorium",
-        "John Dee"
+        "John Dee",
+        "Rock, punk og metal på Rockefeller, Sentrum Scene og John Dee"
       ],
       "date": "2027-09-24",
       "time": "19:00",
@@ -117320,7 +117947,8 @@
       "bands": [
         "The Mission",
         "Auditorium",
-        "Rockefeller Scene"
+        "Rockefeller Scene",
+        "Rock, punk og metal på Rockefeller, Sentrum Scene og John Dee"
       ],
       "date": "2027-09-29",
       "time": "19:00",
@@ -117372,7 +118000,8 @@
       "bands": [
         "Conception",
         "Auditorium",
-        "Rockefeller Scene"
+        "Rockefeller Scene",
+        "Rock, punk og metal på Rockefeller, Sentrum Scene og John Dee"
       ],
       "date": "2027-09-30",
       "time": "19:00",
@@ -117663,7 +118292,8 @@
       "bands": [
         "Conception",
         "Auditorium",
-        "Rockefeller Scene"
+        "Rockefeller Scene",
+        "Rock, punk og metal på Rockefeller, Sentrum Scene og John Dee"
       ],
       "date": "2027-10-01",
       "time": "19:00",
@@ -117891,7 +118521,8 @@
       "bands": [
         "Roy Khan",
         "Auditorium",
-        "Rockefeller Scene"
+        "Rockefeller Scene",
+        "Rock, punk og metal på Rockefeller, Sentrum Scene og John Dee"
       ],
       "date": "2027-10-02",
       "time": "19:00",
@@ -119380,6 +120011,31 @@
       "currency": null,
       "lat": 52.31395,
       "lon": 4.93837,
+      "id": "tm-Z698xZbpZ1kvaZIv_",
+      "title": "Slayyyter | VIP Upgrade (TICKET NOT INCLUDED)",
+      "bands": [
+        "Slayyyter"
+      ],
+      "date": "2027-10-12",
+      "time": "19:01",
+      "venue": "Ziggo Dome",
+      "city": "Amsterdam",
+      "country": "NL",
+      "genre": "Rock",
+      "subGenre": "Pop",
+      "url": "https://www.ticketmaster.nl/event/slayyyter-%7C-vip-upgrade-ticket-not-included--tickets/49028059?language=en-us",
+      "image": "https://s1.ticketm.net/dam/a/b8f/f55cca90-483c-42a3-b780-333cdfa62b8f_RETINA_PORTRAIT_16_9.jpg",
+      "isFestival": false,
+      "onSaleDate": "2026-12-11T09:00:00Z",
+      "availability": null,
+      "firstSeen": "2026-12-14T21:48:02.118Z"
+    },
+    {
+      "priceMin": null,
+      "priceMax": null,
+      "currency": null,
+      "lat": 52.31395,
+      "lon": 4.93837,
       "id": "tm-Z698xZbpZ1k4VuACb",
       "title": "Slayyyter: wor$t man in the world tour",
       "bands": [
@@ -119937,6 +120593,32 @@
       "priceMin": null,
       "priceMax": null,
       "currency": null,
+      "lat": 52.31778,
+      "lon": 4.93636,
+      "id": "tm-Z698xZbpZ16vZebwf8",
+      "title": "Dream Theater | Venue Premium Experiences",
+      "bands": [
+        "Dream Theater",
+        "Ziggo Dome Premium"
+      ],
+      "date": "2027-10-16",
+      "time": "20:01",
+      "venue": "Ziggo Dome Club",
+      "city": "Amsterdam",
+      "country": "NL",
+      "genre": "Metal",
+      "subGenre": "Heavy Metal",
+      "url": "https://www.ticketmaster.nl/event/dream-theater-%7C-venue-premium-experiences-tickets/1002632510?language=en-us",
+      "image": "https://s1.ticketm.net/dam/a/020/9d6c8e61-3336-46e4-a0ed-16b3f1e12020_RETINA_PORTRAIT_16_9.jpg",
+      "isFestival": false,
+      "onSaleDate": "2026-12-04T11:20:00Z",
+      "availability": null,
+      "firstSeen": "2026-12-14T21:48:02.118Z"
+    },
+    {
+      "priceMin": null,
+      "priceMax": null,
+      "currency": null,
       "lat": 50.93311,
       "lon": 5.36207,
       "id": "tm-Z698xZG2Z1kOEOb0s",
@@ -120037,6 +120719,31 @@
       "priceMin": null,
       "priceMax": null,
       "currency": null,
+      "lat": 38.07912,
+      "lon": -0.74335,
+      "id": "tm-LvZ18QsY1sI6RTm5oHbY6",
+      "title": "The Animals - ft Original Member John Steel / House of the Rising Sun",
+      "bands": [
+        "The Animals"
+      ],
+      "date": "2027-10-16",
+      "time": "19:00",
+      "venue": "Benijófar Market",
+      "city": "Alicante",
+      "country": "ES",
+      "genre": "Rock",
+      "subGenre": "Alternative Rock",
+      "url": "https://www.universe.com/events/the-animals-ft-original-member-john-steel-house-of-the-rising-sun-tickets-WTPZMG?ref=ticketmaster",
+      "image": "https://images.universe.com/2bcc3111-d49b-4316-84b8-eebbb662dc9c/-/format/jpeg/-/scale_crop/1024x576/center/-/progressive/yes/-/inline/yes/",
+      "isFestival": false,
+      "onSaleDate": "2026-12-11T15:00:00Z",
+      "availability": null,
+      "firstSeen": "2026-12-14T21:48:02.118Z"
+    },
+    {
+      "priceMin": null,
+      "priceMax": null,
+      "currency": null,
       "lat": 59.91552,
       "lon": 10.7518,
       "id": "tm-Z698xZb_Z1k740s7o",
@@ -120044,7 +120751,8 @@
       "bands": [
         "The Dire Straits Experience",
         "Auditorium",
-        "Sentrum Scene"
+        "Sentrum Scene",
+        "Rock, punk og metal på Rockefeller, Sentrum Scene og John Dee"
       ],
       "date": "2027-10-16",
       "time": "19:00",
@@ -120516,6 +121224,31 @@
       "onSaleDate": "2026-12-04T09:00:00Z",
       "availability": null,
       "firstSeen": "2026-11-30T16:21:10.242Z"
+    },
+    {
+      "priceMin": null,
+      "priceMax": null,
+      "currency": null,
+      "lat": 48.20339,
+      "lon": 16.38947,
+      "id": "tm-Z698xZ5rZ1k0f37_7",
+      "title": "HELDMASCHINE",
+      "bands": [
+        "Heldmaschine"
+      ],
+      "date": "2027-10-21",
+      "time": "19:00",
+      "venue": null,
+      "city": "Vienna",
+      "country": "AT",
+      "genre": "Rock",
+      "subGenre": "Hard Rock",
+      "url": "https://www.ticketmaster.at/event/heldmaschine-tickets/914484644?language=en-us",
+      "image": "https://s1.ticketm.net/dam/a/47a/98a98fde-d3f4-44fc-a140-73c4cefec47a_574581_RETINA_PORTRAIT_16_9.jpg",
+      "isFestival": false,
+      "onSaleDate": "2026-12-14T07:52:00Z",
+      "availability": null,
+      "firstSeen": "2026-12-14T21:48:02.118Z"
     },
     {
       "priceMin": null,
@@ -121779,6 +122512,32 @@
       "onSaleDate": "2026-12-04T09:00:00Z",
       "availability": null,
       "firstSeen": "2026-12-01T23:17:18.404Z"
+    },
+    {
+      "priceMin": null,
+      "priceMax": null,
+      "currency": null,
+      "lat": 59.91803,
+      "lon": 10.75412,
+      "id": "tm-Z698xZb_Z16vvk0vGv",
+      "title": "Living Light, 2027 Tour",
+      "bands": [
+        "Kulturkirken Jakob",
+        "Snatam Kaur"
+      ],
+      "date": "2027-10-27",
+      "time": "20:00",
+      "venue": "Kulturkirken Jakob",
+      "city": "Oslo",
+      "country": "NO",
+      "genre": "Rock",
+      "subGenre": "Pop",
+      "url": "https://www.ticketmaster.no/event/living-light-2027-tour-tickets/1046901301?language=en-us",
+      "image": "https://s1.ticketm.net/dam/a/256/af31cae1-4396-44d4-b102-4261df688256_1697761_RETINA_PORTRAIT_16_9.jpg",
+      "isFestival": false,
+      "onSaleDate": "2026-12-14T09:30:00Z",
+      "availability": null,
+      "firstSeen": "2026-12-14T21:48:02.118Z"
     },
     {
       "priceMin": null,
@@ -123316,6 +124075,32 @@
       "onSaleDate": "2026-11-13T10:00:00Z",
       "availability": null,
       "firstSeen": "2026-11-09T13:27:38.463Z"
+    },
+    {
+      "priceMin": null,
+      "priceMax": null,
+      "currency": null,
+      "lat": 52.31778,
+      "lon": 4.93636,
+      "id": "tm-Z698xZbpZ1kGNfbrp",
+      "title": "Powerwolf | Venue Premium Experiences",
+      "bands": [
+        "Powerwolf",
+        "Ziggo Dome Premium"
+      ],
+      "date": "2027-11-06",
+      "time": "20:01",
+      "venue": "Ziggo Dome Club",
+      "city": "Amsterdam",
+      "country": "NL",
+      "genre": "Metal",
+      "subGenre": "Heavy Metal",
+      "url": "https://www.ticketmaster.nl/event/powerwolf-%7C-venue-premium-experiences-tickets/323518796?language=en-us",
+      "image": "https://s1.ticketm.net/dam/a/fdf/fda9a963-2925-41ff-9257-7c12010eefdf_RETINA_PORTRAIT_16_9.jpg",
+      "isFestival": false,
+      "onSaleDate": "2026-11-13T10:00:00Z",
+      "availability": null,
+      "firstSeen": "2026-12-14T21:48:02.118Z"
     },
     {
       "priceMin": null,
@@ -125346,6 +126131,32 @@
       "priceMin": null,
       "priceMax": null,
       "currency": null,
+      "lat": 52.31778,
+      "lon": 4.93636,
+      "id": "tm-Z698xZbpZ1kFf0wOk",
+      "title": "MIKA | Venue Premium Experiences",
+      "bands": [
+        "MIKA",
+        "Ziggo Dome Premium"
+      ],
+      "date": "2027-11-22",
+      "time": "20:01",
+      "venue": "Ziggo Dome Club",
+      "city": "Amsterdam",
+      "country": "NL",
+      "genre": "Rock",
+      "subGenre": "Pop",
+      "url": "https://www.ticketmaster.nl/event/mika-%7C-venue-premium-experiences-tickets/214932806?language=en-us",
+      "image": "https://s1.ticketm.net/dam/a/160/1dcdab36-6f79-4d29-9141-14b82602a160_RETINA_PORTRAIT_16_9.jpg",
+      "isFestival": false,
+      "onSaleDate": "2026-12-04T09:00:00Z",
+      "availability": null,
+      "firstSeen": "2026-12-14T21:48:02.118Z"
+    },
+    {
+      "priceMin": null,
+      "priceMax": null,
+      "currency": null,
       "lat": 51.23024,
       "lon": 4.44176,
       "id": "tm-Z698xZG2Z16vZ3ZbCo",
@@ -126684,6 +127495,32 @@
       "priceMin": null,
       "priceMax": null,
       "currency": null,
+      "lat": 52.31778,
+      "lon": 4.93636,
+      "id": "tm-Z698xZbpZ16vfUxkFJ",
+      "title": "Within Temptation | Venue Premium Experiences",
+      "bands": [
+        "Within Temptation",
+        "Ziggo Dome Premium"
+      ],
+      "date": "2027-12-04",
+      "time": "20:01",
+      "venue": "Ziggo Dome Club",
+      "city": "Amsterdam",
+      "country": "NL",
+      "genre": "Metal",
+      "subGenre": "Heavy Metal",
+      "url": "https://www.ticketmaster.nl/event/within-temptation-%7C-venue-premium-experiences-tickets/1536886226?language=en-us",
+      "image": "https://s1.ticketm.net/dam/a/0aa/fab5f588-466e-4978-9436-b9bbd913d0aa_RETINA_PORTRAIT_16_9.jpg",
+      "isFestival": false,
+      "onSaleDate": "2026-12-02T10:00:00Z",
+      "availability": null,
+      "firstSeen": "2026-12-14T21:48:02.118Z"
+    },
+    {
+      "priceMin": null,
+      "priceMax": null,
+      "currency": null,
       "lat": 40.42394,
       "lon": -3.6758,
       "id": "tm-Z698xZ2qZ16vjVb9OV",
@@ -127111,6 +127948,58 @@
       "onSaleDate": "2026-10-28T15:00:00Z",
       "availability": null,
       "firstSeen": "2026-12-12T20:15:25.493Z"
+    },
+    {
+      "priceMin": null,
+      "priceMax": null,
+      "currency": null,
+      "lat": 59.9126,
+      "lon": 10.7548,
+      "id": "tm-Z698xZb_Z16vbwkefV",
+      "title": "Powerwolf",
+      "bands": [
+        "Powerwolf",
+        "Apocalyptica",
+        "Majestica"
+      ],
+      "date": "2027-12-14",
+      "time": "19:00",
+      "venue": "Oslo Spektrum",
+      "city": "Oslo",
+      "country": "NO",
+      "genre": "Rock",
+      "subGenre": "Hard Rock",
+      "url": "https://www.ticketmaster.no/event/powerwolf-tickets/1632182534?language=en-us",
+      "image": "https://s1.ticketm.net/dam/a/258/1f752700-9542-442c-aa85-c6475523e258_RETINA_PORTRAIT_16_9.jpg",
+      "isFestival": false,
+      "onSaleDate": "2026-11-13T10:00:00Z",
+      "availability": null,
+      "firstSeen": "2026-12-14T21:48:02.118Z"
+    },
+    {
+      "priceMin": null,
+      "priceMax": null,
+      "currency": null,
+      "lat": 40.42703,
+      "lon": -3.69969,
+      "id": "tm-Z698xZ2qZ1kba19vJ",
+      "title": "PUBLIC IMAGE LTD (PiL) - ACTUAL INTELLIGENCE TOUR 2027",
+      "bands": [
+        "Public Image Ltd"
+      ],
+      "date": "2027-12-14",
+      "time": "20:30",
+      "venue": "Sala But",
+      "city": "Madrid",
+      "country": "ES",
+      "genre": "Rock",
+      "subGenre": "Pop",
+      "url": "https://www.ticketmaster.es/event/public-image-ltd-pil-actual-intelligence-tour-2027-tickets/609297066?language=en-us",
+      "image": "https://s1.ticketm.net/dam/a/814/9c16b764-1184-4dcf-a8eb-d74f62b68814_RETINA_PORTRAIT_16_9.jpg",
+      "isFestival": false,
+      "onSaleDate": "2026-11-27T09:00:00Z",
+      "availability": null,
+      "firstSeen": "2026-12-14T21:48:02.118Z"
     }
   ]
 }
